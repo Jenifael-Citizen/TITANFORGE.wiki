@@ -5,6 +5,3 @@ __Découpage de divisions__
 
 __Structuration de l'orga__
 - [Structure Rapide](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Structure-Rapide)
-- [Structure Haut Commandement](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Structure-Haut-Commandement)
-- [Structure Divisions](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Structure-Divisions)
-- [Structure Académie](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Structure-Acad%C3%A9mie)
