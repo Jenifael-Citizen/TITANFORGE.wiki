@@ -46,3 +46,7 @@ Voici une idée rapide de la structurations de l'orga
 [plus d'infos..](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Structure-Acad%C3%A9mie)
 
 ---
+
+- Page [**Structures**](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/D%C3%A9coupage-de-divisions)
+
+---
