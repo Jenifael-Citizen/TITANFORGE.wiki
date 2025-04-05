@@ -13,6 +13,7 @@ Voici une idée de hiérarchie de l'orga
 - 🔱 **Officiers Supérieurs**
 
 *Fonctions*
+Le Conseil d'État supervise l’organisation dans son ensemble, fixe les grandes orientations, garantit la cohérence stratégique entre les divisions et veille à l'efficacité opérationnelle.
 
 ---
 
@@ -23,6 +24,9 @@ Voici une idée de hiérarchie de l'orga
 - 👑 **Ministres**
 
 *Fonctions*
+- Définit les grandes orientations politiques et structurelles de l’organisation.
+- Prend les décisions majeures (alliances, stratégies générales, priorités).
+- Supervise les ministères et valide les grandes campagnes.
 
 ---
 
@@ -33,6 +37,9 @@ Voici une idée de hiérarchie de l'orga
 - 🔱 **Vice-Amiraux**
 
 *Fonctions*
+- Dirigent chaque division selon les objectifs fixés par le Haut Conseil.
+- Coordonnent les Capitaines et assurent le bon fonctionnement opérationnel.
+- Participent à l’élaboration des procédures internes, méthodes de travail et standards de formation.
 
 ---
 
@@ -43,6 +50,9 @@ Voici une idée de hiérarchie de l'orga
 - ⚓ **Capitaines**
 
 *Fonctions*
+- Encadrent un rôle spécifique au sein d’une division (ex : minage, transport...).
+- Dispensent les formations avancées et garantissent l’application des procédures internes.
+- Servent de relais entre les décisions stratégiques et les actions sur le terrain.
 
 ---
 
@@ -53,6 +63,9 @@ Voici une idée de hiérarchie de l'orga
 - 🪖 **Majors**
 
 *Fonctions*
+- Organisent les équipes et veillent à leur efficacité terrain.
+- Forment et évaluent les Matelots sur les missions.
+- Assurent la cohésion de groupe et le respect de la hiérarchie.
 
 ---
 
@@ -63,3 +76,6 @@ Voici une idée de hiérarchie de l'orga
 - 🛑 _Volontaires Aspirants_
 
 *Fonctions*
+- Participent aux opérations selon leur spécialisation.
+- Appliquent les consignes données par les Sous-Officiers.
+- S’intègrent aux escouades, développent leur savoir-faire et progressent dans la hiérarchie.
