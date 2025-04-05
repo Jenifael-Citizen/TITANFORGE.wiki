@@ -32,6 +32,7 @@ Voici une idée rapide de la structurations de l'orga
 | 🛑 _Volontaires Aspirants_ | Nouveaux membres en formation | Recrues |
 
 [plus d'infos.. sur le Découpage](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/D%C3%A9coupage-de-divisions)
+
 [plus d'infos.. sur la Structure](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Structure-Divisions)
 
 ---
