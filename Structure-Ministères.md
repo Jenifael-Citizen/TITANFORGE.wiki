@@ -10,9 +10,9 @@ Voici une idée détaillé de la structurations des Ministères
 
 *Composition*
 - 🎓 **Ministre des Formations**
-- *Conseiller en Formation Technique* → Responsable de la formation dans les métiers techniques (ex : minage, construction, réparation).
-- *Conseiller en Formation Gestion* → Responsable des formations en gestion, planification, et gestion des ressources.
-- *Conseiller en Formation Militaire* → Responsable des formations tactiques, de combat et de défense (ex : stratégie militaire, techniques de combat).
+- 🛠️ *Conseiller en Formation Technique* → Responsable de la formation dans les métiers techniques (ex : minage, construction, réparation).
+- 📋 *Conseiller en Formation Gestion* → Responsable des formations en gestion, planification, et gestion des ressources.
+- ⚔️ *Conseiller en Formation Militaire* → Responsable des formations tactiques, de combat et de défense (ex : stratégie militaire, techniques de combat).
 
 *Fonctions*
 - Assure la formation des recrues selon les besoins de l’organisation.
@@ -25,8 +25,8 @@ Voici une idée détaillé de la structurations des Ministères
 
 *Composition*
 - 👥 **Ministre du Recrutement**
-- *Conseillers en Sélection des Recrues* → Responsable du processus de sélection et d'intégration des nouvelles recrues.
-- *Conseillers en Suivi des Recrues* → Suivi de l’évolution des nouvelles recrues après leur arrivée.
+- 🔍 *Conseillers en Sélection des Recrues* → Responsable du processus de sélection et d'intégration des nouvelles recrues.
+- 📊 *Conseillers en Suivi des Recrues* → Suivi de l’évolution des nouvelles recrues après leur arrivée.
 
 *Fonctions*
 - Établit et met en œuvre les stratégies de recrutement pour attirer de nouveaux membres.
@@ -40,8 +40,8 @@ Voici une idée détaillé de la structurations des Ministères
 
 *Composition*
 - 📢 **Ministre du Marketing**
-- *Conseiller en Stratégies de Communication* → Responsable des stratégies de communication et de visibilité.
-- *Conseiller en Gestion  des Réseaux Sociaux* → Gère la présence en ligne et les réseaux sociaux de l’organisation.
+- 📣 *Conseiller en Stratégies de Communication* → Responsable des stratégies de communication et de visibilité.
+- 🌐 *Conseiller en Gestion  des Réseaux Sociaux* → Gère la présence en ligne et les réseaux sociaux de l’organisation.
 
 *Fonctions*
 - Élaborer et mettre en œuvre des stratégies de communication.
@@ -54,8 +54,8 @@ Voici une idée détaillé de la structurations des Ministères
 
 *Composition*
 - 🌍 **Ministre de la Diplomatie**
-- *Conseillers en Négociations* → Responsable des négociations et accords entre factions.
-- *Conseillers en Relations Intergalactique* → Gère les relations avec les autres organisations et factions.
+- 🤝 *Conseillers en Négociations* → Responsable des négociations et accords entre factions.
+- 🌐 *Conseillers en Relations Intergalactique* → Gère les relations avec les autres organisations et factions.
 
 *Fonctions*
 - Gère les relations avec d’autres organisations (alliances, pactes de non-agression…).
