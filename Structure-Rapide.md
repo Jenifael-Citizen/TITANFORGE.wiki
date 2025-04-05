@@ -24,6 +24,17 @@ Voici une idée rapide de la structurations de l'orga
 
 ---
 
+## **📌 Hiérarchie Ministères**
+
+| Grade | Fonction |
+| -- | -- |
+| 🎩 **Ministres** | Responsable de la gestion stratégique et opérationnelle de l'organisation. |
+| 🎓 *Conseillers Ministériels* | Conseiller expert dans un domaine spécifique, apportant leur expertise aux ministres. |
+
+[plus d'infos..](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Structure-Acad%C3%A9mie)
+
+---
+
 ## **📌 Hiérarchie des divisions**
 
 | Grade | Fonction | Niveau |
