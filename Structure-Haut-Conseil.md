@@ -1,8 +1,8 @@
 ---
 
-# **Idée de structures du Haut Commandement**
+# **Idée de structures du Haut Conseil**
 
-Voici une idée détaillé de la structurations du Haut Commandement
+Voici une idée détaillé de la structurations du Haut Conseil
 
 ---
 
