@@ -13,7 +13,7 @@ Voici une idée pour organiser l'orga
 - 🔱 **Officiers Supérieurs**
 
 *Fonctions*
-Le Conseil d'État supervise l’organisation dans son ensemble, fixe les grandes orientations, garantit la cohérence stratégique entre les divisions et veille à l'efficacité opérationnelle.
+- Le Conseil d'État supervise l’organisation dans son ensemble, fixe les grandes orientations, garantit la cohérence stratégique entre les divisions et veille à l'efficacité opérationnelle.
 
 ---
 
