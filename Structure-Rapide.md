@@ -12,7 +12,7 @@ Voici une idée rapide de la structurations de l'orga
 
 - **4 Présidents (Fondateurs)**
 
-### 👑 **MINISTRES**
+### 🎩 **MINISTRES**
 
 - 🛠️ **Ministre des Formations**
 - 👥 **Ministre du Recrutement**
