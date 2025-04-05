@@ -11,8 +11,8 @@ Voici une idée rapide de la structurations de l'orga
 - 👑 **4 Présidents (Fondateurs)**
 - 🛠️ **Ministre des Formations**
 - 👥 **Ministre du Recrutement**
-- 🎯 **Ministre du Marketing**
-- 🤝 **Ministre de la Diplomatie**
+- 📢 **Ministre du Marketing**
+- 🌍 **Ministre de la Diplomatie**
 
 [plus d'infos..](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Structure-Haut-Conseil)
 
