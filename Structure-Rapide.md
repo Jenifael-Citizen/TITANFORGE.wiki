@@ -62,9 +62,9 @@ Voici une idée rapide de la structurations de l'orga
 
 ---
 
-## **📌 Hiérarchie de l'orga**
+## **📌 Organisation de l'orga**
 
-[plus d'infos..](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Hi%C3%A9rarchie)
+[plus d'infos..](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Organisation)
 
 ---
 
