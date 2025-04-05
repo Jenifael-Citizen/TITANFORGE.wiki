@@ -6,7 +6,7 @@ Voici une idée détaillé de la structurations du Haut Conseil
 
 ---
 
-## **👑 HAUT COMMANDEMENT**
+## **👑 HAUT CONSEIL**
 
 - **4 Présidents (Fondateurs)**
 - **Ministres :**
