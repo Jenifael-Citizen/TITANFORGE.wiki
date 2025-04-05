@@ -41,7 +41,7 @@ Voici une idée détaillé de la structurations des Ministères
 *Composition*
 - 📢 **Ministre du Marketing**
 - 📣 *Conseiller en Stratégies de Communication* → Responsable des stratégies de communication et de visibilité.
-- 🌐 *Conseiller en Gestion  des Réseaux Sociaux* → Gère la présence en ligne et les réseaux sociaux de l’organisation.
+- 💻 *Conseiller en Gestion  des Réseaux Sociaux* → Gère la présence en ligne et les réseaux sociaux de l’organisation.
 
 *Fonctions*
 - Élaborer et mettre en œuvre des stratégies de communication.
