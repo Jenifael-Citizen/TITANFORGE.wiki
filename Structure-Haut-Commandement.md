@@ -18,3 +18,7 @@ Voici une idée détaillé de la structurations du Haut Commandement
     - 🤝 **Ministre de la Diplomatie** → Gère les relations inter-organisations et les alliances.
 
 ---
+
+- Page [**Structures**](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/D%C3%A9coupage-de-divisions)
+
+---
