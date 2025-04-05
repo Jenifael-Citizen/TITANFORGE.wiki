@@ -6,11 +6,13 @@ Voici une idée rapide de la structurations de l'orga
 
 ---
 
-## **👑 PRÉSIDENTS**
+## 👑 **HAUT CONSEIL**
+
+### 👑 **PRÉSIDENTS**
 
 - **4 Présidents (Fondateurs)**
 
-## **👑 MINISTRES**
+### 👑 **MINISTRES**
 
 - 🛠️ **Ministre des Formations**
 - 👥 **Ministre du Recrutement**
@@ -29,7 +31,7 @@ Voici une idée rapide de la structurations de l'orga
 | 🔱 **Amiral** | Commande la division | Chef de Division |
 | ⚓ **Capitaine** | Dirige un rôle spécifique au sein de la division | Chef de Section |
 | 🎖 **Lieutenant** | Encadre une équipe sous un Capitaine | Chef d'unité |
-| 🪖 **Caporal** | Dirige une escouade au sein de l'équipe du Lieutenant | Chef d'Escadron |
+| 🪖 **Major** | Dirige une escouade au sein de l'équipe du Lieutenant | Chef d'Escadron |
 | ⚙️ **Matelots** | Membres actifs spécialisés | Membres d'Escadron |
 | 🛑 _Volontaires Aspirants_ | Nouveaux membres en formation | Recrues |
 
