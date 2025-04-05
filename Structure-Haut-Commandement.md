@@ -19,6 +19,6 @@ Voici une idée détaillé de la structurations du Haut Commandement
 
 ---
 
-- Page [**Structures**](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/D%C3%A9coupage-de-divisions)
+- Page [**Structures**](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Structure-Rapide)
 
 ---
