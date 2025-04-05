@@ -8,8 +8,8 @@ Voici une idée détaillé de la structurations du Haut Conseil
 
 ## **👑 HAUT CONSEIL**
 
-- **4 Présidents (Fondateurs)**
-- **Ministres :**
+- 👑 **4 Présidents (Fondateurs)**
+- 🎩 **Ministres :**
   - 🛠️ **Ministre des Formations** → Gère les formations et l’intégration des nouvelles recrues.
     - Ministère des Formations → Académie
   - 👥 **Ministre du Recrutement** → Supervise l’arrivée de nouveaux membres et leur orientation.
