@@ -1,4 +1,4 @@
-# **TITANFORGE CONGLOMERATE**
+---
 
 ## **👑 HAUT COMMANDEMENT**
 
@@ -34,3 +34,4 @@
 | ⚓ **Contre-Amiral** | Formateur expert dans un domaine précis. |
 | 🛑 _Volontaires Aspirants_ | Nouveaux membres en formation. |
 
+---
