@@ -13,17 +13,17 @@ Voici une idée détaillé de la structurations des divisions dans l'orga
 - 🔱 **Amiral de Déméter**
   - ⚓ **Capitaine du Minage**
     - 🎖 **Lieutenants**
-      - 🪖 **Caporaux**
+      - 🪖 **Majors**
         - ⚙️ **Matelots**
         - 🛑 _Volontaires Aspirants_
   - ⚓ **Capitaine du Salvage**
     - 🎖 **Lieutenants**
-      - 🪖 **Caporaux**
+      - 🪖 **Majors**
         - ⚙️ **Matelots**
         - 🛑 _Volontaires Aspirants_
   - ⚓ **Capitaine de la Fermes et de la Chasse**
     - 🎖 **Lieutenants**
-      - 🪖 **Caporaux**
+      - 🪖 **Majors**
         - ⚙️ **Matelots**
         - 🛑 _Volontaires Aspirants_
 
@@ -32,21 +32,21 @@ Voici une idée détaillé de la structurations des divisions dans l'orga
 - 🔱 **Amiral d’Hermès**
   - ⚓ **Capitaine Vente/Achat**
     - 🎖 **Lieutenants**
-      - 🪖 **Caporaux**
+      - 🪖 **Majors**
         - ⚙️ **Matelots**
         - 🛑 _Volontaires Aspirants_
   - ⚓ **Capitaine Gestion des Stocks**
     - 🎖 **Lieutenants**
-      - 🪖 **Caporaux**
+      - 🪖 **Majors**
         - ⚙️ **Matelots**
         - 🛑 _Volontaires Aspirants_
   - ⚓ **Capitaine des Transports**
     - 🎖 **Lieutenants Transport de Freight**
-      - 🪖 **Caporaux**
+      - 🪖 **Majors**
         - ⚙️ **Matelots**
         - 🛑 _Volontaires Aspirants_
     - 🎖 **Lieutenants Transport de Données**
-      - 🪖 **Caporaux**
+      - 🪖 **Majors**
         - ⚙️ **Matelots**
         - 🛑 _Volontaires Aspirants_
 
@@ -55,22 +55,22 @@ Voici une idée détaillé de la structurations des divisions dans l'orga
 - 🔱 **Amiral d’Héphaïstos**
   - ⚓ **Capitaine Construction de Bases**
     - 🎖 **Lieutenants**
-      - 🪖 **Caporaux**
+      - 🪖 **Majors**
         - ⚙️ **Matelots**
         - 🛑 _Volontaires Aspirants_
   - ⚓ **Capitaine Craft d’Items FPS**
     - 🎖 **Lieutenants**
-      - 🪖 **Caporaux**
+      - 🪖 **Majors**
         - ⚙️ **Matelots**
         - 🛑 _Volontaires Aspirants_
   - ⚓ **Capitaine Craft de Modules de Vaisseaux**
     - 🎖 **Lieutenants**
-      - 🪖 **Caporaux**
+      - 🪖 **Majors**
         - ⚙️ **Matelots**
         - 🛑 _Volontaires Aspirants_
   - ⚓ **Capitaine Construction/Réparation de Vaisseaux**
     - 🎖 **Lieutenants**
-      - 🪖 **Caporaux**
+      - 🪖 **Majors**
         - ⚙️ **Matelots**
         - 🛑 _Volontaires Aspirants_
 
@@ -79,17 +79,17 @@ Voici une idée détaillé de la structurations des divisions dans l'orga
 - 🔱 **Amiral d’Apollon**
   - ⚓ **Capitaine Cartographie**
     - 🎖 **Lieutenants**
-      - 🪖 **Caporaux**
+      - 🪖 **Majors**
         - ⚙️ **Matelots**
         - 🛑 _Volontaires Aspirants_
   - ⚓ **Capitaine Repérage de Sites**
     - 🎖 **Lieutenants**
-      - 🪖 **Caporaux**
+      - 🪖 **Majors**
         - ⚙️ **Matelots**
         - 🛑 _Volontaires Aspirants_
   - ⚓ **Capitaine Sciences**
     - 🎖 **Lieutenants**
-      - 🪖 **Caporaux**
+      - 🪖 **Majors**
         - ⚙️ **Matelots**
         - 🛑 _Volontaires Aspirants_
 
@@ -98,22 +98,22 @@ Voici une idée détaillé de la structurations des divisions dans l'orga
 - 🔱 **Amiral d’Athéna**
   - ⚓ **Capitaine Escorte et Défense**
     - 🎖 **Lieutenants**
-      - 🪖 **Caporaux**
+      - 🪖 **Majors**
         - ⚙️ **Matelots**
         - 🛑 _Volontaires Aspirants_
   - ⚓ **Capitaine Combat Terrestre**
     - 🎖 **Lieutenants**
-      - 🪖 **Caporaux**
+      - 🪖 **Majors**
         - ⚙️ **Matelots**
         - 🛑 _Volontaires Aspirants_
   - ⚓ **Capitaine Soutien Médical**
     - 🎖 **Lieutenants**
-      - 🪖 **Caporaux**
+      - 🪖 **Majors**
         - ⚙️ **Matelots**
         - 🛑 _Volontaires Aspirants_
   - ⚓ **Capitaine Soutien de Ravitaillement et Réparation**
     - 🎖 **Lieutenants**
-      - 🪖 **Caporaux**
+      - 🪖 **Majors**
         - ⚙️ **Matelots**
         - 🛑 _Volontaires Aspirants_
 
