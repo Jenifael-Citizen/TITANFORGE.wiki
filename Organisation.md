@@ -48,22 +48,24 @@ Voici une idée pour organiser l'orga
 *Composition*
 - ⚓ **Contre-Amiraux**
 - ⚓ **Capitaines**
+- 🎖 **Lieutenants**
 
 *Fonctions*
 - Encadrent un rôle spécifique au sein d’une division (ex : minage, transport...).
 - Dispensent les formations avancées et garantissent l’application des procédures internes.
 - Servent de relais entre les décisions stratégiques et les actions sur le terrain.
+- Gèrent les unités, en supervisant les opérations quotidiennes et la cohésion au sein de leur équipe.
+- Organisent et coordonnent les missions selon les besoins opérationnels.
 
 ---
 
-## 🎖 **SOUS OFFICIERS**
+## 🪖 **SOUS OFFICIERS**
 
 *Composition*
-- 🎖 **Lieutenants**
 - 🪖 **Majors**
 
 *Fonctions*
-- Organisent les équipes et veillent à leur efficacité terrain.
+- Veillent à l'exécution des tâches spécifiques de l'escouade.
 - Forment et évaluent les Matelots sur les missions.
 - Assurent la cohésion de groupe et le respect de la hiérarchie.
 
