@@ -63,3 +63,7 @@ Voici une idée détaillé de la structurations de l'Académie de l'orga
     - 🛑 _Volontaires Aspirants_
 
 ---
+
+- Page [**Structures**](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Structure-Rapide)
+
+---
