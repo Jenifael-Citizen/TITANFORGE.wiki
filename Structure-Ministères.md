@@ -6,17 +6,33 @@ Voici une idée détaillé de la structurations des Ministères
 
 ---
 
+## 🎓 **MINISTÈRE DES FORMATIONS**
+
+*Composition*
+- **Ministre des Formations**
+- *Conseiller en Formation Technique* → Responsable de la formation dans les métiers techniques (ex : minage, construction, réparation).
+- *Conseiller en Formation Gestion* → Responsable des formations en gestion, planification, et gestion des ressources.
+- *Conseiller en Formation Militaire* → Responsable des formations tactiques, de combat et de défense (ex : stratégie militaire, techniques de combat).
+
+*Fonctions*
+- Assure la formation des recrues selon les besoins de l’organisation.
+- Organise des formations spécialisées et des évaluations continues pour garantir l’efficacité de l’organisation.
+- Met en place des programmes de perfectionnement pour les membres expérimentés.
+
+---
+
 ## 👥 **MINISTÈRE DU RECRUTEMENT**
 
 *Composition*
-- 👤 **Ministre du Recrutement**
-- 🧠 *Conseillers Ministériels au Recrutement*
+- **Ministre du Recrutement**
+- *Conseillers en Sélection des Recrues* → Responsable du processus de sélection et d'intégration des nouvelles recrues.
+- *Conseillers en Suivi des Recrues* → Suivi de l’évolution des nouvelles recrues après leur arrivée.
 
 *Fonctions*
-- Établit et met en œuvre les stratégies de recrutement internes et externes.
-- Supervise la gestion des candidatures et des processus d'intégration des nouvelles recrues.
+- Établit et met en œuvre les stratégies de recrutement pour attirer de nouveaux membres.
 - Organise des campagnes de recrutement en jeu, sur Discord et autres plateformes externes.
-- Les Conseillers Ministériels assistent dans la sélection des profils, les entretiens et l'intégration des nouveaux membres.
+- Supervise la gestion des candidatures et des processus d'intégration des nouvelles recrues.
+- Assure un suivi personnalisé des recrues en formation.
 
 ---
 
@@ -24,26 +40,27 @@ Voici une idée détaillé de la structurations des Ministères
 
 *Composition*
 - 📢 **Ministre du Marketing**
-- *Conseiller en Communication*
-- *Conseiller en Gestion de Campagne*
+- *Conseiller en Stratégies de Communication* → Responsable des stratégies de communication et de visibilité.
+- *Conseiller en Gestion  des Réseaux Sociaux* → Gère la présence en ligne et les réseaux sociaux de l’organisation.
 
 *Fonctions*
-- Crée et gère les supports visuels (logos, bannières, vidéos…).
+- Élaborer et mettre en œuvre des stratégies de communication.
 - Organise des campagnes marketing et des événements pour promouvoir l'organisation.
 - Anime les réseaux sociaux et autres supports de communication externes (Discord, forums, etc.).
 
 ---
 
-## 🤝 **MINISTÈRE DE LA DIPLOMATIE**
+## 🌍 **MINISTÈRE DE LA DIPLOMATIE**
 
 *Composition*
-- 🤝 **Ministre de la Diplomatie**
-- 🤝 *Conseillers en Négociations*
-- 🤝 *Conseillers en Relations Étrangères*
+- **Ministre de la Diplomatie**
+- *Conseillers en Négociations* → Responsable des négociations et accords entre factions.
+- *Conseillers en Relations Intergalactique* → Gère les relations avec les autres organisations et factions.
 
 *Fonctions*
 - Gère les relations avec d’autres organisations (alliances, pactes de non-agression…).
-- Établit des contacts et négocie des ententes avec d'autres groupes.
+- Organiser des rencontres, négociations et accords pour promouvoir des alliances ou des accords commerciaux.
 - Organise les protocoles d'entente et veille au bon maintien des relations diplomatiques.
+- Assurer la représentation de l’organisation lors d’événements diplomatiques ou inter-factions.
 
 ---
