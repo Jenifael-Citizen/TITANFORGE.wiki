@@ -31,7 +31,7 @@ Voici une idée rapide de la structurations de l'orga
 | 🎩 **Ministres** | Responsable de la gestion stratégique et opérationnelle de l'organisation. |
 | 🎓 *Conseillers Ministériels* | Conseiller expert dans un domaine spécifique, apportant leur expertise aux ministres. |
 
-[plus d'infos..](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Structure-Acad%C3%A9mie)
+[plus d'infos..](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Structure-Minist%C3%A8res)
 
 ---
 
