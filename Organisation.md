@@ -30,6 +30,18 @@ Voici une idée pour organiser l'orga
 
 ---
 
+## 🎓 **CONSEILLERS MINISTÉRIELS**
+
+*Composition*
+- 🎓 *Conseillers Ministériels*
+
+*Fonction*
+- Assistent les Ministres dans la gestion quotidienne de leur département.
+- Servent de relais entre les Ministres et les membres de terrain pour garantir la cohérence des actions.
+- Peuvent être chargés de missions spécifiques ou temporaires en fonction des priorités de l'organisation.
+
+---
+
 ## 🔱 **OFFICIERS SUPÉRIEURS**
 
 *Composition*
