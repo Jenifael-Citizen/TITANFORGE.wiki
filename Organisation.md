@@ -1,8 +1,8 @@
 ---
 
-# **Idée de hiérarchie pour l'orga**
+# **Idée d'organisation pour l'orga**
 
-Voici une idée de hiérarchie de l'orga
+Voici une idée pour organiser l'orga
 
 ---
 
