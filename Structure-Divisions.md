@@ -118,3 +118,7 @@ Voici une idée détaillé de la structurations des divisions dans l'orga
         - 🛑 _Volontaires Aspirants_
 
 ---
+
+- Page [**Structures**](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Structure-Rapide)
+
+---
