@@ -10,7 +10,7 @@ Voici une idée rapide de la structurations de l'orga
 
 ### 👑 **PRÉSIDENTS**
 
-- **4 Présidents (Fondateurs)**
+- 👑 **4 Présidents (Fondateurs)**
 
 ### 🎩 **MINISTRES**
 
