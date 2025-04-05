@@ -6,7 +6,7 @@ Voici une idée détaillé de la structurations de l'Académie de l'orga
 
 ---
 
-## **🎓 ACADÉMIE (Ministère des Formations)**
+## **🎓 ACADÉMIE**
 
 ### **🌾 Division DÉMÉTER**
 
