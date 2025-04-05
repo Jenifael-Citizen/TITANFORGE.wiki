@@ -21,7 +21,7 @@ Le Conseil d'État supervise l’organisation dans son ensemble, fixe les grande
 
 *Composition*
 - 👑 **Présidents**
-- 👑 **Ministres**
+- 🎩 **Ministres**
 
 *Fonctions*
 - Définit les grandes orientations politiques et structurelles de l’organisation.
