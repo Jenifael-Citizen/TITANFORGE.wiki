@@ -9,7 +9,7 @@ Voici une idée détaillé de la structurations des Ministères
 ## 🎓 **MINISTÈRE DES FORMATIONS**
 
 *Composition*
-- **Ministre des Formations**
+- 🎓 **Ministre des Formations**
 - *Conseiller en Formation Technique* → Responsable de la formation dans les métiers techniques (ex : minage, construction, réparation).
 - *Conseiller en Formation Gestion* → Responsable des formations en gestion, planification, et gestion des ressources.
 - *Conseiller en Formation Militaire* → Responsable des formations tactiques, de combat et de défense (ex : stratégie militaire, techniques de combat).
@@ -24,7 +24,7 @@ Voici une idée détaillé de la structurations des Ministères
 ## 👥 **MINISTÈRE DU RECRUTEMENT**
 
 *Composition*
-- **Ministre du Recrutement**
+- 👥 **Ministre du Recrutement**
 - *Conseillers en Sélection des Recrues* → Responsable du processus de sélection et d'intégration des nouvelles recrues.
 - *Conseillers en Suivi des Recrues* → Suivi de l’évolution des nouvelles recrues après leur arrivée.
 
@@ -53,7 +53,7 @@ Voici une idée détaillé de la structurations des Ministères
 ## 🌍 **MINISTÈRE DE LA DIPLOMATIE**
 
 *Composition*
-- **Ministre de la Diplomatie**
+- 🌍 **Ministre de la Diplomatie**
 - *Conseillers en Négociations* → Responsable des négociations et accords entre factions.
 - *Conseillers en Relations Intergalactique* → Gère les relations avec les autres organisations et factions.
 
