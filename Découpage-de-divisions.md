@@ -10,15 +10,15 @@ Voici une Idée de découpage des différents rôles, en divisions et de leurs n
 
 Voici une idée de découpage des différents rôles
 
-- **🌾 Division Industrie** → Minage, Salvage, Agriculture, Chasse
+- **🌾 Division Industrie** → *Division Civile* → Minage, Salvage, Agriculture, Chasse
 
-- **💰 Division Commerce et Finance** → Vente, Stocks, Transport de freight, Transport de données
+- **💰 Division Commerce et Finance** → *Division Civile* → Vente, Stocks, Transport de freight, Transport de données
 
-- **🛠️ Division Craft** → Construction, Fabrication, Réparation
+- **🛠️ Division Craft** → *Division Civile* → Construction, Fabrication, Réparation
 
-- **🌌 Division Exploration et Sciences** → Cartographie, Repérage, Sciences
+- **🌌 Division Exploration et Sciences** → *Division Militaire* → Cartographie, Repérage, Sciences
 
-- ⚔️ **Division Militaire** → Défense, Sécurité, Ravitaillement et Réparation
+- ⚔️ **Division Militaire** → *Division Militaire* → Défense, Sécurité, Ravitaillement et Réparation
 
 ---
 
