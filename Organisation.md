@@ -88,7 +88,7 @@ Voici une idée pour organiser l'orga
 - Forment et évaluent les Matelots/Ouvriers sur les missions.
 - Assurent la cohésion de groupe et le respect de la hiérarchie.
 
-> ### 🪖 **Majors | Chefs d'Équipes**
+> ### 🪖 **Majors | Manager**
 > - Veillent à l'exécution des tâches spécifiques de l'Escadron/Équipe.
 > - Assistent les Lieutenants/Directeurs de Production dans la coordination quotidienne des opérations.
 > - Encadrent et assurent le suivi des performances de leur équipe.
