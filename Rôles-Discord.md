@@ -10,7 +10,7 @@
 
 > 🔱 *Directions*
 > - 🔱 Directeurs Général
-> - 🔱 Directeurs des Ressources Humaines
+> - 🔱 Directeurs des Formations Continues
 
 > 🔱 *Officiers Supérieurs*
 > - 🔱 Amiraux
