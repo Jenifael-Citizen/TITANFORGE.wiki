@@ -1,6 +1,6 @@
 ---
 
-# Idée Découpages des divisions pour l'orga
+Idée Découpages des divisions pour l'orga
 
 Voici une Idée de découpage des différents rôles, en divisions et de leurs noms
 
