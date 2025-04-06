@@ -29,7 +29,7 @@ Voici une idée détaillé de la structurations des divisions dans l'orga
 
 ### **💰 Division HERMÈS**
 
-- 🔱 **Amiral d’Hermès**
+- 🔱 **Directeur Général d’Hermès**
   - ⚓ **Directeur des Vente/Achat**
     - 🎖 **Directeurs de Production**
       - 🪖 **Managers**
@@ -52,7 +52,7 @@ Voici une idée détaillé de la structurations des divisions dans l'orga
 
 ### **🛠️ Division HÉPHAÏSTOS**
 
-- 🔱 **Amiral d’Héphaïstos**
+- 🔱 **Directeur Général d’Héphaïstos**
   - ⚓ **Directeur de Construction de Bases**
     - 🎖 **Directeurs de Production**
       - 🪖 **Managers**
