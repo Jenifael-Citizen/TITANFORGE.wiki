@@ -6,7 +6,9 @@ Voici une idée détaillé de la structurations de l'Académie de l'orga
 
 ---
 
-## **🎓 TITANFORGE ACADÉMIE**
+# **🎓 TITANFORGE ACADÉMIE**
+
+## **🎓 Université TITANFORGE**
 - Dispense les formations plus spécifique au Nouveaux Arrivants
 - Aide à la formation continue des anciens membres, afin de toujours faire évoluer l'orga
 
@@ -57,21 +59,28 @@ Voici une idée détaillé de la structurations de l'Académie de l'orga
 
 ---
 
-## Centre de Formation
+## **🎓 École TITANFORGE**
+- Ouverts à tous Citoyens, incluant ceux qui ne veulent pas forcément rejoindre l'orga
 - Tous Citoyens voulant rejoindre l'orga devra passer par là
 - Évalue les Nouveaux Aspirants, les forme si nécessaire et les oriente dans l'Université
 - Dispense les formations basiques aux joueurs qui en ont besoins
 
-> ### Centre de Formation
-> - 🔱 **Directeur de Formations**
->   - ⚓ **Sous Directeur de Formations de Pilotage**
+> - 🔱 **Directeur de l'École TITANFORGE**
+>   - ⚓ **Professeurs de Pilotage**
 >     - 🛑 _Citoyens Aspirants_
->   - ⚓ **Sous Directeur de Formations de Gestion de Vaisseaux**
+>     -  _Citoyens Élèves_
+>   - ⚓ **Professeurs de Gestion de Vaisseaux**
 >     - 🛑 _Citoyens Aspirants_
->   - ⚓ **Sous Directeur de Formations de Gestion d'Inventaire**
+>     -  _Citoyens Élèves_
+>   - ⚓ **Professeurs de Gestion d'Inventaire**
 >     - 🛑 _Citoyens Aspirants_
->   - ⚓ **Sous Directeur de Formations de Gestion d'Outils Web**
+>     -  _Citoyens Élèves_
+>   - ⚓ **Professeurs de Gestion d'Outils Web**
 >     - 🛑 _Citoyens Aspirants_
+>     -  _Citoyens Élèves_
+>   - ⚓ **Professeurs de Gestion de Missions et Réputations**
+>     - 🛑 _Citoyens Aspirants_
+>     -  _Citoyens Élèves_
 
 ---
 
