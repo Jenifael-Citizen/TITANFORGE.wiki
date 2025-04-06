@@ -1,6 +1,6 @@
 ---
 
-# **Idée de structures pour l'orga**
+**Idée de structures pour l'orga**
 
 Voici une idée rapide de la structurations de l'orga
 
