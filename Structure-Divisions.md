@@ -10,84 +10,84 @@ Voici une idée détaillé de la structurations des divisions dans l'orga
 
 ### **🌾 Division DÉMÉTER**
 
-- 🔱 **Amiral de Déméter**
-  - ⚓ **Capitaine du Minage**
-    - 🎖 **Lieutenants**
-      - 🪖 **Majors**
-        - ⚙️ **Matelots**
-        - 🛑 _Volontaires Aspirants_
-  - ⚓ **Capitaine du Salvage**
-    - 🎖 **Lieutenants**
-      - 🪖 **Majors**
-        - ⚙️ **Matelots**
-        - 🛑 _Volontaires Aspirants_
-  - ⚓ **Capitaine de la Fermes et de la Chasse**
-    - 🎖 **Lieutenants**
-      - 🪖 **Majors**
-        - ⚙️ **Matelots**
-        - 🛑 _Volontaires Aspirants_
+- 🔱 **Directeur Général de Déméter**
+  - ⚓ **Directeur du Minage**
+    - 🎖 **Directeurs de Production**
+      - 🪖 **Managers**
+        - ⚙️ **Ouvriers**
+        - 🛑 _Apprentis_
+  - ⚓ **Directeur du Salvage**
+    - 🎖 **Directeurs de Production**
+      - 🪖 **Managers**
+        - ⚙️ **Ouvriers**
+        - 🛑 _Apprentis_
+  - ⚓ **Directeur de la Fermes et de la Chasse**
+    - 🎖 **Directeurs de Production**
+      - 🪖 **Managers**
+        - ⚙️ **Ouvriers**
+        - 🛑 _Apprentis_
 
 ### **💰 Division HERMÈS**
 
 - 🔱 **Amiral d’Hermès**
-  - ⚓ **Capitaine Vente/Achat**
-    - 🎖 **Lieutenants**
-      - 🪖 **Majors**
-        - ⚙️ **Matelots**
-        - 🛑 _Volontaires Aspirants_
-  - ⚓ **Capitaine Gestion des Stocks**
-    - 🎖 **Lieutenants**
-      - 🪖 **Majors**
-        - ⚙️ **Matelots**
-        - 🛑 _Volontaires Aspirants_
-  - ⚓ **Capitaine des Transports**
-    - 🎖 **Lieutenants Transport de Freight**
-      - 🪖 **Majors**
-        - ⚙️ **Matelots**
-        - 🛑 _Volontaires Aspirants_
-    - 🎖 **Lieutenants Transport de Données**
-      - 🪖 **Majors**
-        - ⚙️ **Matelots**
-        - 🛑 _Volontaires Aspirants_
+  - ⚓ **Directeur des Vente/Achat**
+    - 🎖 **Directeurs de Production**
+      - 🪖 **Managers**
+        - ⚙️ **Ouvriers**
+        - 🛑 _Apprentis_
+  - ⚓ **Directeur de Gestion des Stocks**
+    - 🎖 **Directeurs de Production**
+      - 🪖 **Managers**
+        - ⚙️ **Ouvriers**
+        - 🛑 _Apprentis_
+  - ⚓ **Directeur des Transports**
+    - 🎖 **Directeurs de Transport de Freight**
+      - 🪖 **Managers**
+        - ⚙️ **Ouvriers**
+        - 🛑 _Apprentis_
+    - 🎖 **Directeurs de Transport de Données**
+      - 🪖 **Managers**
+        - ⚙️ **Ouvriers**
+        - 🛑 _Apprentis_
 
 ### **🛠️ Division HÉPHAÏSTOS**
 
 - 🔱 **Amiral d’Héphaïstos**
-  - ⚓ **Capitaine Construction de Bases**
-    - 🎖 **Lieutenants**
-      - 🪖 **Majors**
-        - ⚙️ **Matelots**
-        - 🛑 _Volontaires Aspirants_
-  - ⚓ **Capitaine Craft d’Items FPS**
-    - 🎖 **Lieutenants**
-      - 🪖 **Majors**
-        - ⚙️ **Matelots**
-        - 🛑 _Volontaires Aspirants_
-  - ⚓ **Capitaine Craft de Modules de Vaisseaux**
-    - 🎖 **Lieutenants**
-      - 🪖 **Majors**
-        - ⚙️ **Matelots**
-        - 🛑 _Volontaires Aspirants_
-  - ⚓ **Capitaine Construction/Réparation de Vaisseaux**
-    - 🎖 **Lieutenants**
-      - 🪖 **Majors**
-        - ⚙️ **Matelots**
-        - 🛑 _Volontaires Aspirants_
+  - ⚓ **Directeur de Construction de Bases**
+    - 🎖 **Directeurs de Production**
+      - 🪖 **Managers**
+        - ⚙️ **Ouvriers**
+        - 🛑 _Apprentis_
+  - ⚓ **Directeur de Craft d’Items FPS**
+    - 🎖 **Directeurs de Production**
+      - 🪖 **Managers**
+        - ⚙️ **Ouvriers**
+        - 🛑 _Apprentis_
+  - ⚓ **Directeur de Craft de Modules de Vaisseaux**
+    - 🎖 **Directeurs de Production**
+      - 🪖 **Managers**
+        - ⚙️ **Ouvriers**
+        - 🛑 _Apprentis_
+  - ⚓ **Directeur de Construction/Réparation de Vaisseaux**
+    - 🎖 **Directeurs de Production**
+      - 🪖 **Managers**
+        - ⚙️ **Ouvriers**
+        - 🛑 _Apprentis_
 
 ### **🌌 Division APOLLON**
 
 - 🔱 **Amiral d’Apollon**
-  - ⚓ **Capitaine Cartographie**
+  - ⚓ **Contre-Amiral Cartographie**
     - 🎖 **Lieutenants**
       - 🪖 **Majors**
         - ⚙️ **Matelots**
         - 🛑 _Volontaires Aspirants_
-  - ⚓ **Capitaine Repérage de Sites**
+  - ⚓ **Contre-Amiral Repérage de Sites**
     - 🎖 **Lieutenants**
       - 🪖 **Majors**
         - ⚙️ **Matelots**
         - 🛑 _Volontaires Aspirants_
-  - ⚓ **Capitaine Sciences**
+  - ⚓ **Contre-Amiral Sciences**
     - 🎖 **Lieutenants**
       - 🪖 **Majors**
         - ⚙️ **Matelots**
@@ -96,22 +96,22 @@ Voici une idée détaillé de la structurations des divisions dans l'orga
 ### **⚔️ Division ATHÉNA**
 
 - 🔱 **Amiral d’Athéna**
-  - ⚓ **Capitaine Escorte et Défense**
+  - ⚓ **Contre-Amiral Escorte et Défense**
     - 🎖 **Lieutenants**
       - 🪖 **Majors**
         - ⚙️ **Matelots**
         - 🛑 _Volontaires Aspirants_
-  - ⚓ **Capitaine Combat Terrestre**
+  - ⚓ **Contre-Amiral Combat Terrestre**
     - 🎖 **Lieutenants**
       - 🪖 **Majors**
         - ⚙️ **Matelots**
         - 🛑 _Volontaires Aspirants_
-  - ⚓ **Capitaine Soutien Médical**
+  - ⚓ **Contre-Amiral Soutien Médical**
     - 🎖 **Lieutenants**
       - 🪖 **Majors**
         - ⚙️ **Matelots**
         - 🛑 _Volontaires Aspirants_
-  - ⚓ **Capitaine Soutien de Ravitaillement et Réparation**
+  - ⚓ **Contre-Amiral Soutien de Ravitaillement et Réparation**
     - 🎖 **Lieutenants**
       - 🪖 **Majors**
         - ⚙️ **Matelots**
