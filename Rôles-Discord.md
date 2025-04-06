@@ -1,7 +1,7 @@
 ---
-
 **Spéciaux**
-- Conseillers suprêmes → Les Bots
+> - Conseillers suprêmes → Les Bots
+---
 
 🏛️ **Conseil d'État**
 > 👑 *Haut Conseil*
@@ -15,3 +15,9 @@
 > 🔱 *Officiers Supérieurs*
 > - 🔱 Amiraux
 > - 🔱 Vice-Amiraux
+---
+
+🎓 **Conseillers Ministériels**
+> - 🎓 Conseillers Ministériels
+---
+
