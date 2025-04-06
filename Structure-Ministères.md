@@ -1,6 +1,6 @@
 ---
 
-# **Idée de structures des Ministères**
+**Idée de structures des Ministères**
 
 Voici une idée détaillé de la structurations des Ministères
 
