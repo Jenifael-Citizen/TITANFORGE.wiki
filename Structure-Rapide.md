@@ -31,9 +31,9 @@ Voici une idée rapide de la structurations de l'orga
 | Grade | Fonction | Niveau |
 | -- | -- | -- |
 | 🔱 **Amiral** | Commande la division | Chef de Division |
-| ⚓ **Capitaine** | Dirige un rôle spécifique au sein de la division | Chef de Section |
-| 🎖 **Lieutenant** | Encadre une équipe sous un Capitaine | Chef d'unité |
-| 🪖 **Major** | Dirige une escouade au sein de l'équipe du Lieutenant | Chef d'Escadron |
+| ⚓ **Contre-Amiral** | Dirige un rôle spécifique au sein de la division | Chef de Section |
+| 🎖 **Lieutenant** | Encadre une équipe sous un Contre-Amiral | Chef d'unité |
+| 🪖 **Major** | Dirige un escadron au sein de l'équipe du Lieutenant | Chef d'Escadron |
 | ⚙️ **Matelots** | Membres actifs spécialisés | Membres d'Escadron |
 | 🛑 _Volontaires Aspirants_ | Nouveaux membres en formation | Recrues |
 
@@ -46,7 +46,7 @@ Voici une idée rapide de la structurations de l'orga
 | Grade | Fonction | Niveau |
 | -- | -- | -- |
 | 🔱 **Vice-Amiral** | Responsable de la formation au sein d’une division. | Chef Formateur de Division |
-| ⚓ **Contre-Amiral** | Formateur expert dans un domaine précis. | Chef Formateur de Section |
+| ⚓ **Capitaine** | Formateur expert dans un domaine précis. | Chef Formateur de Section |
 | 🛑 _Volontaires Aspirants_ | Nouveaux membres en formation. | Recrues |
 
 [plus d'infos..](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Structure-Acad%C3%A9mie)
