@@ -71,7 +71,7 @@ Voici une idée rapide de la structurations de l'orga
 
 ### 🎓 École TITANFORGE
 > | Grade | Fonction |
-> | -- | -- | -- |
+> | -- | -- |
 > | 🔱 **Directeur de l'École TITANFORGE** | Responsable de l'école |
 > | ⚓ **Professeurs** | Professeurs dans un domaine précis. |
 > | 🛑 _Citoyens Aspirants_ | Citoyens voulant rejoindre l'orga |
