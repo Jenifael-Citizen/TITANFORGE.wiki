@@ -55,6 +55,8 @@ Voici une idée rapide de la structurations de l'orga
 ## **📌 Hiérarchie Académie**
 
 ### 🎓 Université TITANFORGE
+> 🔱 **Directeur de l'Université TitanForge**
+
 > *Divisions Militaires*
 > | Grade | Fonction | Niveau |
 > | -- | -- | -- |
