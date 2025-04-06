@@ -66,9 +66,6 @@ Voici une idée détaillé de la structurations de l'Académie de l'orga
 - Dispense les formations basiques aux joueurs qui en ont besoins
 
 > - 🔱 **Directeur de l'École TITANFORGE**
->   - ⚓ **Professeurs de Pilotage**
->     - 🛑 _Citoyens Aspirants_
->     -  _Citoyens Élèves_
 >   - ⚓ **Professeurs de Gestion de Vaisseaux**
 >     - 🛑 _Citoyens Aspirants_
 >     -  _Citoyens Élèves_
@@ -79,6 +76,15 @@ Voici une idée détaillé de la structurations de l'Académie de l'orga
 >     - 🛑 _Citoyens Aspirants_
 >     -  _Citoyens Élèves_
 >   - ⚓ **Professeurs de Gestion de Missions et Réputations**
+>     - 🛑 _Citoyens Aspirants_
+>     -  _Citoyens Élèves_
+>   - ⚓ **Professeurs de Pilotage**
+>     - 🛑 _Citoyens Aspirants_
+>     -  _Citoyens Élèves_
+>   - ⚓ **Professeurs de Combat en Vaisseaux**
+>     - 🛑 _Citoyens Aspirants_
+>     -  _Citoyens Élèves_
+>   - ⚓ **Professeurs de Combat FPS**
 >     - 🛑 _Citoyens Aspirants_
 >     -  _Citoyens Élèves_
 
