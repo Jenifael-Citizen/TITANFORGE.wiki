@@ -31,16 +31,19 @@ Voici une idée rapide pour organiser l'orga
 
 # 🪖 **SOUS OFFICIERS | CHEFS**
 > ### 🪖 **Majors | Manager**
+> *Premier Maître | Chef d'Équipe* → Ajout futur possible
 
 ---
 
 # ⚙️ **MATELOT | OUVRIER**
+> *Quartier-Maître | Ouvrier Modèle* → Ajout futur possible
 > ### ⚙️ **Matelots | Ouvriers**
 > ### 🛑 _Volontaires Aspirants | Apprentis_
 
 ---
 
 # 👤 **CITOYENS**
+> ### ⚓ **Professeurs**
 > ### 👤 **Citoyens**
 > ### 🛂 **Citoyens Aspirants**
 > ### 👶 **Citoyens Élèves**
