@@ -12,7 +12,7 @@ Voici une idée détaillé de la structurations de l'Académie de l'orga
 - Dispense les formations plus spécifique au Nouveaux Arrivants
 - Aide à la formation continue des anciens membres, afin de toujours faire évoluer l'orga
 
-> ### 🔱 **Directeur de l'Université TitanForge**
+> ### 🔱 **Directeur de l'Université TITANFORGE**
 > ### **🌾 Division DÉMÉTER**
 > - 🔱 **Directeur de Formations de Déméter**
 >   - ⚓ **Sous Directeur de Formations Minage**
@@ -66,7 +66,7 @@ Voici une idée détaillé de la structurations de l'Académie de l'orga
 - Évalue les Nouveaux Aspirants, les forme si nécessaire et les oriente dans l'Université
 - Dispense les formations basiques aux joueurs qui en ont besoins
 
-> ### 🔱 **Directeur de l'École TitanForge**
+> ### 🔱 **Directeur de l'École TITANFORGE**
 > - ⚓ **Professeurs de Gestion de Vaisseaux**
 >   - 🛑 _Citoyens Aspirants_
 >   -  _Citoyens Élèves_
