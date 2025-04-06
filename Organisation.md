@@ -110,3 +110,22 @@ Voici une idée pour organiser l'orga
 > - Doivent valider leur intégration par des missions et formations de base.
 > - Peuvent être réorientés ou promus selon leur profil, motivation et résultats.
 
+---
+
+# 👤 **CITOYENS**
+
+- Permet l’observation de l’organisation avant un engagement officiel.
+- Peut inclure des collaborateurs extérieurs, ou des membres en attente d’intégration.
+
+> ### 👤 **Citoyens**
+> - Membres de la communauté ne faisant pas partie de l'organisation.
+> - Ont accès aux espaces communautaires et publics, ainsi qu'à l'École TITANFORGE.
+> - Peuvent intégrer les rangs actifs sur demande.
+> ### 🛂 **Citoyens Aspirants**
+> - Citoyens dans la communauté, intéressés par une future intégration.
+> - Sont suivis et évalués avant d’être admis.
+> - Suivent un parcours encadré au sein de l’École, si besoin.
+> ### 👶 **Citoyens Élèves**
+> - Personnes inscrites à l’École TITANFORGE sans volonté actuelle de rejoindre l’organisation.
+> - Viennent pour apprendre et se former dans un cadre neutre.
+> - Peuvent évoluer vers le statut d’Aspirant selon leur intérêt.
