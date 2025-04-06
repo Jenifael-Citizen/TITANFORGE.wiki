@@ -1,6 +1,6 @@
 ---
 
-# **Idée de structures des Divisions**
+**Idée de structures des Divisions**
 
 Voici une idée détaillé de la structurations des divisions dans l'orga
 
