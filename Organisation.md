@@ -26,20 +26,20 @@ Voici une idée pour organiser l'orga
 > - Gèrent les équipes sous leur ministère et coordonnent les actions transversales.
 > - Proposent des projets ou réformes pour améliorer l’efficacité de l’organisation.
 
-## 🔱 **OFFICIERS SUPÉRIEURS**
+## 🔱 **OFFICIERS SUPÉRIEURS | DIRECTIONS GÉNÉRALES**
 
 - Dirigent chaque division selon les objectifs fixés par le Haut Conseil.
-- Coordonnent les Capitaines et assurent le bon fonctionnement opérationnel.
+- Coordonnent et assurent le bon fonctionnement opérationnel.
 - Participent à l’élaboration des procédures internes, méthodes de travail et standards de formation.
 
-> ### 🔱 **Amiraux**
+> ### 🔱 **Amiraux | Directeurs Général**
 > - Commandent une division dans son ensemble.
 > - Garantissent la coordination entre les différentes sections (rôles) de leur division.
 > - Assurent l’application des directives stratégiques issues du Haut Conseil.
 > - Représentent leur division au sein du Conseil d’État.
-> ### 🔱 **Vice-Amiraux**
+> ### 🔱 **Vice-Amiraux | Directeurs de Formations**
 > - Responsables de la formation dans leur division.
-> - Supervisent les Capitaines et garantissent la qualité des enseignements internes.
+> - Supervisent et garantissent la qualité des enseignements internes.
 > - Adaptent les formations aux besoins.
 > - Assurent la montée en compétence des membres et le suivi des cursus.
 
@@ -57,49 +57,49 @@ Voici une idée pour organiser l'orga
 
 ---
 
-# ⚓ **OFFICIERS**
+# ⚓ **OFFICIERS | DIRECTIONS**
 
 - Encadrent un rôle spécifique au sein d’une division.
 - Dispensent les formations avancées et garantissent l’application des procédures internes.
 - Servent de relais entre les décisions stratégiques et les actions sur le terrain.
-- Gèrent les unités, en supervisant les opérations quotidiennes et la cohésion au sein de leur équipe.
+- Gèrent les membres, en supervisant les opérations quotidiennes et la cohésion au sein de leur équipe.
 - Organisent et coordonnent les missions selon les besoins opérationnels.
 
-> ### ⚓ **Contre-Amiraux**
+> ### ⚓ **Contre-Amiraux | Directeur de Secteur**
 > - Responsables opérationnels d’un rôle précis au sein de leur division.
 > - Coordonnent les unités et veillent à la bonne exécution des missions.
 > - Font appliquer les directives de l'Amiral et assurent la cohérence des actions de terrain.
 > - Assurent un lien direct avec les Lieutenants sur les opérations.
-> ### ⚓ **Capitaines**
+> ### ⚓ **Capitaines | Sous Directeurs de Formations**
 > - Responsables de la formation spécialisée pour un rôle donné.
 > - Développent et appliquent les programmes d’enseignement.
 > - Évaluent les compétences des membres, participent à leur progression.
-> - Collaborent avec les Vice-Amiraux et l’Académie pour maintenir un haut niveau de professionnalisme.
-> ### 🎖 **Lieutenants**
+> - Collaborent avec les Vice-Amiraux/Directeurs de Formations.. pour maintenir un haut niveau de professionnalisme.
+> ### 🎖 **Lieutenants | Directeurs de Production**
 > - Organisent les équipes opérationnelles pour les différentes missions.
 > - Supervisent les actions sur le terrain et veillent à leur bon déroulement.
-> - Commandent une Unité (équipe spécialisée) sous la direction d’un Contre-Amiral.
+> - Commandent une Unité/Ligne de Production (équipe spécialisée) sous la direction d’un Contre-Amiral/Directeurs de Secteur.
 
 ---
 
-# 🪖 **SOUS OFFICIERS**
+# 🪖 **SOUS OFFICIERS | CHEFS**
 
 - Organisent les équipes et veillent à leur efficacité terrain.
-- Forment et évaluent les Matelots sur les missions.
+- Forment et évaluent les Matelots/Ouvriers sur les missions.
 - Assurent la cohésion de groupe et le respect de la hiérarchie.
 
-> ### 🪖 **Majors**
-> - Veillent à l'exécution des tâches spécifiques de l'Escadron.
-> - Assistent les Lieutenants dans la coordination quotidienne des opérations.
-> - Encadrent et assurent le suivi des performances de leur escouade.
+> ### 🪖 **Majors | Chefs d'Équipes**
+> - Veillent à l'exécution des tâches spécifiques de l'Escadron/Équipe.
+> - Assistent les Lieutenants/Directeurs de Production dans la coordination quotidienne des opérations.
+> - Encadrent et assurent le suivi des performances de leur équipe.
 
 ---
 
-## ⚙️ **MATELOT**
+## ⚙️ **MATELOT | OUVRIER**
 
 *Composition*
-- ⚙️ **Matelots**
-- 🛑 _Volontaires Aspirants_
+- ⚙️ **Matelots | Ouvriers**
+- 🛑 _Volontaires Aspirants | Apprentis_
 
 *Fonctions*
 - Participent aux opérations selon leur spécialisation.
