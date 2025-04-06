@@ -19,6 +19,8 @@ Voici une idée rapide pour organiser l'orga
 # 🎓 **MINISTÈRES**
 > ### 🎩 **Ministres**
 > ### 🎓 *Conseillers Ministériels*
+> ### 🔱 *Directeur de l'Université*
+> ### 🔱 *Directeur de l'École*
 
 ---
 
