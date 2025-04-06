@@ -91,7 +91,7 @@ Voici une idée pour organiser l'orga
 > ### 🪖 **Majors**
 > - Veillent à l'exécution des tâches spécifiques de l'Escadron.
 > - Assistent les Lieutenants dans la coordination quotidienne des opérations.
-> - Encadrent les Caporaux et assurent le suivi des performances de leur escouade.
+> - Encadrent et assurent le suivi des performances de leur escouade.
 
 ---
 
