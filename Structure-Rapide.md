@@ -54,7 +54,7 @@ Voici une idée rapide de la structurations de l'orga
 
 ## **📌 Hiérarchie Académie**
 
-### Université TITANFORGE
+### 🎓 Université TITANFORGE
 > *Divisions Militaires*
 > | Grade | Fonction | Niveau |
 > | -- | -- | -- |
@@ -68,6 +68,14 @@ Voici une idée rapide de la structurations de l'orga
 > | 🔱 **Directeur de Formations** | Responsable de la formation au sein d’une division. | Chef Formateur de Division |
 > | ⚓ **Sous Directeur de Formations** | Formateur expert dans un domaine précis. | Chef Formateur de Secteur |
 > | 🛑 _Apprenti_ | Nouveaux membres en formation. | Recrue |
+
+### 🎓 École TITANFORGE
+> | Grade | Fonction |
+> | -- | -- | -- |
+> | 🔱 **Directeur de l'École TITANFORGE** | Responsable de l'école |
+> | ⚓ **Professeurs** | Professeurs dans un domaine précis. |
+> | 🛑 _Citoyens Aspirants_ | Citoyens voulant rejoindre l'orga |
+> | _Citoyens Élèves_ | Citoyens voulant découvrir les bases du jeu |
 
 [plus d'infos..](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Structure-Acad%C3%A9mie)
 
