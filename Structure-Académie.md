@@ -66,28 +66,28 @@ Voici une idée détaillé de la structurations de l'Académie de l'orga
 - Évalue les Nouveaux Aspirants, les forme si nécessaire et les oriente dans l'Université
 - Dispense les formations basiques aux joueurs qui en ont besoins
 
-> - 🔱 **Directeur de l'École TitanForge**
->   - ⚓ **Professeurs de Gestion de Vaisseaux**
->     - 🛑 _Citoyens Aspirants_
->     -  _Citoyens Élèves_
->   - ⚓ **Professeurs de Gestion d'Inventaire**
->     - 🛑 _Citoyens Aspirants_
->     -  _Citoyens Élèves_
->   - ⚓ **Professeurs de Gestion d'Outils Web**
->     - 🛑 _Citoyens Aspirants_
->     -  _Citoyens Élèves_
->   - ⚓ **Professeurs de Gestion de Missions et Réputations**
->     - 🛑 _Citoyens Aspirants_
->     -  _Citoyens Élèves_
->   - ⚓ **Professeurs de Pilotage**
->     - 🛑 _Citoyens Aspirants_
->     -  _Citoyens Élèves_
->   - ⚓ **Professeurs de Combat en Vaisseaux**
->     - 🛑 _Citoyens Aspirants_
->     -  _Citoyens Élèves_
->   - ⚓ **Professeurs de Combat FPS**
->     - 🛑 _Citoyens Aspirants_
->     -  _Citoyens Élèves_
+> ### 🔱 **Directeur de l'École TitanForge**
+> - ⚓ **Professeurs de Gestion de Vaisseaux**
+>   - 🛑 _Citoyens Aspirants_
+>   -  _Citoyens Élèves_
+> - ⚓ **Professeurs de Gestion d'Inventaire**
+>   - 🛑 _Citoyens Aspirants_
+>   -  _Citoyens Élèves_
+> - ⚓ **Professeurs de Gestion d'Outils Web**
+>   - 🛑 _Citoyens Aspirants_
+>   -  _Citoyens Élèves_
+> - ⚓ **Professeurs de Gestion de Missions et Réputations**
+>   - 🛑 _Citoyens Aspirants_
+>   -  _Citoyens Élèves_
+> - ⚓ **Professeurs de Pilotage**
+>   - 🛑 _Citoyens Aspirants_
+>   -  _Citoyens Élèves_
+> - ⚓ **Professeurs de Combat en Vaisseaux**
+>   - 🛑 _Citoyens Aspirants_
+>   -  _Citoyens Élèves_
+> - ⚓ **Professeurs de Combat FPS**
+>   - 🛑 _Citoyens Aspirants_
+>   -  _Citoyens Élèves_
 
 ---
 
