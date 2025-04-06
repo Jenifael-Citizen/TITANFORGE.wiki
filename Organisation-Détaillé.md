@@ -1,6 +1,6 @@
 ---
 
-# **Idée d'organisation pour l'orga**
+**Idée d'organisation pour l'orga**
 
 Voici une idée pour organiser l'orga
 
