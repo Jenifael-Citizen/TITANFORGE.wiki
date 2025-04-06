@@ -6,80 +6,92 @@ Voici une idée pour organiser l'orga
 
 ---
 
-## 🏛️ **CONSEIL D'ÉTAT**
+# 🏛️ **CONSEIL D'ÉTAT**
 
-*Composition*
-- 👑 **Haut Conseil**
-- 🔱 **Officiers Supérieurs**
-
-*Fonctions*
 - Le Conseil d'État supervise l’organisation dans son ensemble, fixe les grandes orientations, garantit la cohérence stratégique entre les divisions et veille à l'efficacité opérationnelle.
-
----
 
 ## 👑 **HAUT CONSEIL**
 
-*Composition*
-- 👑 **Présidents**
-- 🎩 **Ministres**
-
-*Fonctions*
 - Définit les grandes orientations politiques et structurelles de l’organisation.
 - Prend les décisions majeures (alliances, stratégies générales, priorités).
 - Supervise les ministères et valide les grandes campagnes.
 
----
-
-## 🎓 **CONSEILLERS MINISTÉRIELS**
-
-*Composition*
-- 🎓 *Conseillers Ministériels*
-
-*Fonction*
-- Assistent les Ministres dans la gestion quotidienne de leur département.
-- Servent de relais entre les Ministres et les membres de terrain pour garantir la cohérence des actions.
-- Peuvent être chargés de missions spécifiques ou temporaires en fonction des priorités de l'organisation.
-
----
+> ### 👑 **Présidents**
+> - Garants des valeurs, de la vision et de la cohérence globale de l’organisation.
+> - Arbitres en cas de désaccords internes ou entre ministères/divisions.
+> - Valident les promotions au sein des grades supérieurs.
+> - Peuvent convoquer le Haut Conseil pour toute décision stratégique.
+> ### 🎩 **Ministres**
+> - Dirigent chacun un ministère spécifique et appliquent les décisions du Haut Conseil.
+> - Gèrent les équipes sous leur ministère et coordonnent les actions transversales.
+> - Proposent des projets ou réformes pour améliorer l’efficacité de l’organisation.
 
 ## 🔱 **OFFICIERS SUPÉRIEURS**
 
-*Composition*
-- 🔱 **Amiraux**
-- 🔱 **Vice-Amiraux**
-
-*Fonctions*
 - Dirigent chaque division selon les objectifs fixés par le Haut Conseil.
 - Coordonnent les Capitaines et assurent le bon fonctionnement opérationnel.
 - Participent à l’élaboration des procédures internes, méthodes de travail et standards de formation.
 
+> ### 🔱 **Amiraux**
+> - Commandent une division dans son ensemble.
+> - Garantissent la coordination entre les différentes sections (rôles) de leur division.
+> - Assurent l’application des directives stratégiques issues du Haut Conseil.
+> - Représentent leur division au sein du Conseil d’État.
+> ### 🔱 **Vice-Amiraux**
+> - Responsables de la formation dans leur division.
+> - Supervisent les Capitaines et garantissent la qualité des enseignements internes.
+> - Adaptent les formations aux besoins.
+> - Assurent la montée en compétence des membres et le suivi des cursus.
+
 ---
 
-## ⚓ **OFFICIERS**
+# 🎓 **MINISTÈRES**
 
-*Composition*
-- ⚓ **Contre-Amiraux**
-- ⚓ **Capitaines**
-- 🎖 **Lieutenants**
+- Les ministères sont responsables de la gestion et de l'optimisation des différents domaines de l’organisation. Chaque ministère travaille en étroite collaboration avec les autres divisions et les membres de terrain pour garantir une efficacité maximale.
 
-*Fonctions*
-- Encadrent un rôle spécifique au sein d’une division (ex : minage, transport...).
+> ### 🎩 **Ministres**
+> ### 🎓 *Conseillers Ministériels*
+> - Assistent les Ministres dans la gestion quotidienne de leur département.
+> - Servent de relais entre les Ministres et les membres de terrain pour garantir la cohérence des actions.
+> - Peuvent être chargés de missions spécifiques ou temporaires en fonction des priorités de l'organisation.
+
+---
+
+# ⚓ **OFFICIERS**
+
+- Encadrent un rôle spécifique au sein d’une division.
 - Dispensent les formations avancées et garantissent l’application des procédures internes.
 - Servent de relais entre les décisions stratégiques et les actions sur le terrain.
 - Gèrent les unités, en supervisant les opérations quotidiennes et la cohésion au sein de leur équipe.
 - Organisent et coordonnent les missions selon les besoins opérationnels.
 
+> ### ⚓ **Contre-Amiraux**
+> - Responsables opérationnels d’un rôle précis au sein de leur division.
+> - Coordonnent les unités et veillent à la bonne exécution des missions.
+> - Font appliquer les directives de l'Amiral et assurent la cohérence des actions de terrain.
+> - Assurent un lien direct avec les Lieutenants sur les opérations.
+> ### ⚓ **Capitaines**
+> - Responsables de la formation spécialisée pour un rôle donné.
+> - Développent et appliquent les programmes d’enseignement.
+> - Évaluent les compétences des membres, participent à leur progression.
+> - Collaborent avec les Vice-Amiraux et l’Académie pour maintenir un haut niveau de professionnalisme.
+> ### 🎖 **Lieutenants**
+> - Organisent les équipes opérationnelles pour les différentes missions.
+> - Supervisent les actions sur le terrain et veillent à leur bon déroulement.
+> - Commandent une Unité (équipe spécialisée) sous la direction d’un Contre-Amiral.
+
 ---
 
-## 🪖 **SOUS OFFICIERS**
+# 🪖 **SOUS OFFICIERS**
 
-*Composition*
-- 🪖 **Majors**
-
-*Fonctions*
-- Veillent à l'exécution des tâches spécifiques de l'escouade.
+- Organisent les équipes et veillent à leur efficacité terrain.
 - Forment et évaluent les Matelots sur les missions.
 - Assurent la cohésion de groupe et le respect de la hiérarchie.
+
+> ### 🪖 **Majors**
+> - Veillent à l'exécution des tâches spécifiques de l'Escadron.
+> - Assistent les Lieutenants dans la coordination quotidienne des opérations.
+> - Encadrent les Caporaux et assurent le suivi des performances de leur escouade.
 
 ---
 
