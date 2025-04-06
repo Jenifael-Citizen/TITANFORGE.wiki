@@ -54,19 +54,20 @@ Voici une idée rapide de la structurations de l'orga
 
 ## **📌 Hiérarchie Académie**
 
-### Divisions Militaires
-| Grade | Fonction | Niveau |
-| -- | -- | -- |
-| 🔱 **Vice-Amiral** | Responsable de la formation au sein d’une division. | Chef Formateur de Division |
-| ⚓ **Capitaine** | Formateur expert dans un domaine précis. | Chef Formateur de Section |
-| 🛑 _Volontaire Aspirant_ | Nouveaux membres en formation. | Recrue |
+### Université TITANFORGE
+> *Divisions Militaires*
+> | Grade | Fonction | Niveau |
+> | -- | -- | -- |
+> | 🔱 **Vice-Amiral** | Responsable de la formation au sein d’une division. | Chef Formateur de Division |
+> | ⚓ **Capitaine** | Formateur expert dans un domaine précis. | Chef Formateur de Section |
+> | 🛑 _Volontaire Aspirant_ | Nouveaux membres en formation. | Recrue |
 
-### Divisions Civiles
-| Grade | Fonction | Niveau |
-| -- | -- | -- |
-| 🔱 **Directeur de Formations** | Responsable de la formation au sein d’une division. | Chef Formateur de Division |
-| ⚓ **Sous Directeur de Formations** | Formateur expert dans un domaine précis. | Chef Formateur de Secteur |
-| 🛑 _Apprenti_ | Nouveaux membres en formation. | Recrue |
+> *Divisions Civiles*
+> | Grade | Fonction | Niveau |
+> | -- | -- | -- |
+> | 🔱 **Directeur de Formations** | Responsable de la formation au sein d’une division. | Chef Formateur de Division |
+> | ⚓ **Sous Directeur de Formations** | Formateur expert dans un domaine précis. | Chef Formateur de Secteur |
+> | 🛑 _Apprenti_ | Nouveaux membres en formation. | Recrue |
 
 [plus d'infos..](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Structure-Acad%C3%A9mie)
 
