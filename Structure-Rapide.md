@@ -28,6 +28,7 @@ Voici une idée rapide de la structurations de l'orga
 
 ## **📌 Hiérarchie des divisions**
 
+### Divisions Militaires
 | Grade | Fonction | Niveau |
 | -- | -- | -- |
 | 🔱 **Amiral** | Commande la division | Chef de Division |
@@ -37,17 +38,35 @@ Voici une idée rapide de la structurations de l'orga
 | ⚙️ **Matelots** | Membres actifs spécialisés | Membres d'Escadron |
 | 🛑 _Volontaires Aspirants_ | Nouveaux membres en formation | Recrues |
 
+### Divisions Civiles
+| Grade | Fonction | Niveau |
+| -- | -- | -- |
+| 🔱 **Directeur Général** | Commande la division | Chef de Division |
+| ⚓ **Directeur de Secteur** | Dirige un rôle spécifique au sein de la division | Chef de Secteur |
+| 🎖 **Directeur de Production** | Encadre une équipe sous un Contre-Amiral | Chef de Ligne de Production |
+| 🪖 **Chef d'Équipes** | Dirige un escadron au sein de l'équipe du Lieutenant | Chef d'Équipe |
+| ⚙️ **Ouvrier** | Membres actifs spécialisés | Membre d'Équipe |
+| 🛑 _Apprenti_ | Nouveaux membres en formation | Recrue |
+
 [plus d'infos..](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Structure-Divisions)
 
 ---
 
 ## **📌 Hiérarchie Académie**
 
+### Divisions Militaires
 | Grade | Fonction | Niveau |
 | -- | -- | -- |
 | 🔱 **Vice-Amiral** | Responsable de la formation au sein d’une division. | Chef Formateur de Division |
 | ⚓ **Capitaine** | Formateur expert dans un domaine précis. | Chef Formateur de Section |
-| 🛑 _Volontaires Aspirants_ | Nouveaux membres en formation. | Recrues |
+| 🛑 _Volontaire Aspirant_ | Nouveaux membres en formation. | Recrue |
+
+### Divisions Civiles
+| Grade | Fonction | Niveau |
+| -- | -- | -- |
+| 🔱 **Directeur de Formations** | Responsable de la formation au sein d’une division. | Chef Formateur de Division |
+| ⚓ **Sous Directeur de Formations** | Formateur expert dans un domaine précis. | Chef Formateur de Secteur |
+| 🛑 _Apprenti_ | Nouveaux membres en formation. | Recrue |
 
 [plus d'infos..](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Structure-Acad%C3%A9mie)
 
