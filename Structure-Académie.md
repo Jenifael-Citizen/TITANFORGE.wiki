@@ -11,55 +11,55 @@ Voici une idée détaillé de la structurations de l'Académie de l'orga
 ### **🌾 Division DÉMÉTER**
 
 - 🔱 **Vice-Amiral de Déméter**
-  - ⚓ **Contre-Amiral Minage**
+  - ⚓ **Capitaine Minage**
     - 🛑 _Volontaires Aspirants_
-  - ⚓ **Contre-Amiral Salvage**
+  - ⚓ **Capitaine Salvage**
     - 🛑 _Volontaires Aspirants_
-  - ⚓ **Contre-Amiral Agriculture**
+  - ⚓ **Capitaine Agriculture**
     - 🛑 _Volontaires Aspirants_
 
 ### **💰 Division HERMÈS**
 
 - 🔱 **Vice-Amiral d’Hermès**
-  - ⚓ **Contre-Amiral Vente/Achat**
+  - ⚓ **Capitaine Vente/Achat**
     - 🛑 _Volontaires Aspirants_
-  - ⚓ **Contre-Amiral Gestion des Stocks**
+  - ⚓ **Capitaine Gestion des Stocks**
     - 🛑 _Volontaires Aspirants_
-  - ⚓ **Contre-Amiral des Transports**
+  - ⚓ **Capitaine des Transports**
     - 🛑 _Volontaires Aspirants_
 
 ### **🛠️ Division HÉPHAÏSTOS**
 
 - 🔱 **Vice-Amiral d’Héphaïstos**
-  - ⚓ **Contre-Amiral Construction de Bases**
+  - ⚓ **Capitaine Construction de Bases**
     - 🛑 _Volontaires Aspirants_
-  - ⚓ **Contre-Amiral Craft d’Items FPS**
+  - ⚓ **Capitaine Craft d’Items FPS**
     - 🛑 _Volontaires Aspirants_
-  - ⚓ **Contre-Amiral Craft de Modules de Vaisseaux**
+  - ⚓ **Capitaine Craft de Modules de Vaisseaux**
     - 🛑 _Volontaires Aspirants_
-  - ⚓ **Contre-Amiral Construction/Réparation de Vaisseaux**
+  - ⚓ **Capitaine Construction/Réparation de Vaisseaux**
     - 🛑 _Volontaires Aspirants_
 
 ### **🌌 Division APOLLON**
 
 - 🔱 **Vice-Amiral d’Apollon**
-  - ⚓ **Contre-Amiral Cartographie**
+  - ⚓ **Capitaine Cartographie**
     - 🛑 _Volontaires Aspirants_
-  - ⚓ **Contre-Amiral Repérage de Sites**
+  - ⚓ **Capitaine Repérage de Sites**
     - 🛑 _Volontaires Aspirants_
-  - ⚓ **Contre-Amiral Sciences**
+  - ⚓ **Capitaine Sciences**
     - 🛑 _Volontaires Aspirants_
 
 ### **⚔️ Division ATHÉNA**
 
 - 🔱 **Vice-Amiral d’Athéna**
-  - ⚓ **Contre-Amiral Escorte et Défense**
+  - ⚓ **Capitaine Escorte et Défense**
     - 🛑 _Volontaires Aspirants_
-  - ⚓ **Contre-Amiral Combat Terrestre**
+  - ⚓ **Capitaine Combat Terrestre**
     - 🛑 _Volontaires Aspirants_
-  - ⚓ **Contre-Amiral Soutien Médical**
+  - ⚓ **Capitaine Soutien Médical**
     - 🛑 _Volontaires Aspirants_
-  - ⚓ **Contre-Amiral Soutien de Ravitaillement et Réparation**
+  - ⚓ **Capitaine Soutien de Ravitaillement et Réparation**
     - 🛑 _Volontaires Aspirants_
 
 ---
