@@ -27,8 +27,8 @@ Voici une idée rapide pour organiser l'orga
 # ⚓ **OFFICIERS | DIRECTIONS**
 > ### ⚓ **Contre-Amiraux | Directeur de Secteur**
 > ### ⚓ **Capitaines | Sous Directeurs de Formations**
-> > - ⚓ *Professeurs*
 > ### 🎖 **Lieutenants | Directeurs de Production**
+> > - ⚓ *Professeurs*
 
 ---
 
