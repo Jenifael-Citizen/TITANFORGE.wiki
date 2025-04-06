@@ -44,7 +44,7 @@ Voici une idée rapide de la structurations de l'orga
 | 🔱 **Directeur Général** | Commande la division | Chef de Division |
 | ⚓ **Directeur de Secteur** | Dirige un rôle spécifique au sein de la division | Chef de Secteur |
 | 🎖 **Directeur de Production** | Encadre une équipe sous un Contre-Amiral | Chef de Ligne de Production |
-| 🪖 **Chef d'Équipes** | Dirige un escadron au sein de l'équipe du Lieutenant | Chef d'Équipe |
+| 🪖 **Manager** | Dirige une équipe au sein de ligne de production | Manager |
 | ⚙️ **Ouvrier** | Membres actifs spécialisés | Membre d'Équipe |
 | 🛑 _Apprenti_ | Nouveaux membres en formation | Recrue |
 
