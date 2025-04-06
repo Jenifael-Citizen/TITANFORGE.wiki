@@ -9,36 +9,33 @@ Voici une idée détaillé de la structurations de l'Académie de l'orga
 ## **🎓 ACADÉMIE**
 
 ### **🌾 Division DÉMÉTER**
-
-- 🔱 **Vice-Amiral de Déméter**
-  - ⚓ **Capitaine Minage**
-    - 🛑 _Volontaires Aspirants_
-  - ⚓ **Capitaine Salvage**
-    - 🛑 _Volontaires Aspirants_
-  - ⚓ **Capitaine Agriculture**
-    - 🛑 _Volontaires Aspirants_
+- 🔱 **Directeur de Formations de Déméter**
+  - ⚓ **Sous Directeur de Formations Minage**
+    - 🛑 _Apprentis_
+  - ⚓ **Sous Directeur de Formations Salvage**
+    - 🛑 _Apprentis_
+  - ⚓ **Sous Directeur de Formations Agriculture**
+    - 🛑 _Apprentis_
 
 ### **💰 Division HERMÈS**
-
-- 🔱 **Vice-Amiral d’Hermès**
-  - ⚓ **Capitaine Vente/Achat**
-    - 🛑 _Volontaires Aspirants_
-  - ⚓ **Capitaine Gestion des Stocks**
-    - 🛑 _Volontaires Aspirants_
-  - ⚓ **Capitaine des Transports**
-    - 🛑 _Volontaires Aspirants_
+- 🔱 **Directeur de Formations d’Hermès**
+  - ⚓ **Sous Directeur de Formations Vente/Achat**
+    - 🛑 _Apprentis_
+  - ⚓ **Sous Directeur de Formations Gestion des Stocks**
+    - 🛑 _Apprentis_
+  - ⚓ **Sous Directeur de Formations des Transports**
+    - 🛑 _Apprentis_
 
 ### **🛠️ Division HÉPHAÏSTOS**
-
-- 🔱 **Vice-Amiral d’Héphaïstos**
-  - ⚓ **Capitaine Construction de Bases**
-    - 🛑 _Volontaires Aspirants_
-  - ⚓ **Capitaine Craft d’Items FPS**
-    - 🛑 _Volontaires Aspirants_
-  - ⚓ **Capitaine Craft de Modules de Vaisseaux**
-    - 🛑 _Volontaires Aspirants_
-  - ⚓ **Capitaine Construction/Réparation de Vaisseaux**
-    - 🛑 _Volontaires Aspirants_
+- 🔱 **Directeur de Formations d’Héphaïstos**
+  - ⚓ **Sous Directeur de Formations Construction de Bases**
+    - 🛑 _Apprentis_
+  - ⚓ **Sous Directeur de Formations Craft d’Items FPS**
+    - 🛑 _Apprentis_
+  - ⚓ **Sous Directeur de Formations Craft de Modules de Vaisseaux**
+    - 🛑 _Apprentis_
+  - ⚓ **Sous Directeur de Formations Construction/Réparation de Vaisseaux**
+    - 🛑 _Apprentis_
 
 ### **🌌 Division APOLLON**
 
