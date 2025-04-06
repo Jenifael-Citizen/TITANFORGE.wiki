@@ -13,7 +13,7 @@ Voici une idée détaillé de la structurations de l'Académie de l'orga
 - Aide à la formation continue des anciens membres, afin de toujours faire évoluer l'orga
 
 > ### 🔱 **Directeur de l'Université TITANFORGE**
-> ### **🌾 Division DÉMÉTER**
+
 > - 🔱 **Directeur de Formations de Déméter**
 >   - ⚓ **Sous Directeur de Formations Minage**
 >     - 🛑 _Apprentis_
@@ -21,7 +21,7 @@ Voici une idée détaillé de la structurations de l'Académie de l'orga
 >     - 🛑 _Apprentis_
 >   - ⚓ **Sous Directeur de Formations Agriculture**
 >     - 🛑 _Apprentis_
-> ### **💰 Division HERMÈS**
+
 > - 🔱 **Directeur de Formations d’Hermès**
 >   - ⚓ **Sous Directeur de Formations Vente/Achat**
 >     - 🛑 _Apprentis_
@@ -29,7 +29,7 @@ Voici une idée détaillé de la structurations de l'Académie de l'orga
 >     - 🛑 _Apprentis_
 >   - ⚓ **Sous Directeur de Formations des Transports**
 >     - 🛑 _Apprentis_
-> ### **🛠️ Division HÉPHAÏSTOS**
+
 > - 🔱 **Directeur de Formations d’Héphaïstos**
 >   - ⚓ **Sous Directeur de Formations Construction de Bases**
 >     - 🛑 _Apprentis_
@@ -39,7 +39,7 @@ Voici une idée détaillé de la structurations de l'Académie de l'orga
 >     - 🛑 _Apprentis_
 >   - ⚓ **Sous Directeur de Formations Construction/Réparation de Vaisseaux**
 >     - 🛑 _Apprentis_
-> ### **🌌 Division APOLLON**
+
 > - 🔱 **Vice-Amiral d’Apollon**
 >   - ⚓ **Capitaine Cartographie**
 >     - 🛑 _Volontaires Aspirants_
@@ -47,7 +47,7 @@ Voici une idée détaillé de la structurations de l'Académie de l'orga
 >     - 🛑 _Volontaires Aspirants_
 >   - ⚓ **Capitaine Sciences**
 >     - 🛑 _Volontaires Aspirants_
-> ### **⚔️ Division ATHÉNA**
+
 > - 🔱 **Vice-Amiral d’Athéna**
 >   - ⚓ **Capitaine Escorte et Défense**
 >     - 🛑 _Volontaires Aspirants_
