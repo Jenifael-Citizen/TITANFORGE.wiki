@@ -68,26 +68,26 @@ Voici une idée détaillé de la structurations de l'Académie de l'orga
 
 > ### 🔱 **Directeur de l'École TITANFORGE**
 > - ⚓ **Professeurs de Gestion de Vaisseaux**
->   - 🛑 _Citoyens Aspirants_
->   -  _Citoyens Élèves_
+>   - 🛂 _Citoyens Aspirants_
+>   - 👶 _Citoyens Élèves_
 > - ⚓ **Professeurs de Gestion d'Inventaire**
->   - 🛑 _Citoyens Aspirants_
->   -  _Citoyens Élèves_
+>   - 🛂 _Citoyens Aspirants_
+>   - 👶 _Citoyens Élèves_
 > - ⚓ **Professeurs de Gestion d'Outils Web**
->   - 🛑 _Citoyens Aspirants_
->   -  _Citoyens Élèves_
+>   - 🛂 _Citoyens Aspirants_
+>   - 👶 _Citoyens Élèves_
 > - ⚓ **Professeurs de Gestion de Missions et Réputations**
->   - 🛑 _Citoyens Aspirants_
->   -  _Citoyens Élèves_
+>   - 🛂 _Citoyens Aspirants_
+>   - 👶 _Citoyens Élèves_
 > - ⚓ **Professeurs de Pilotage**
->   - 🛑 _Citoyens Aspirants_
->   -  _Citoyens Élèves_
+>   - 🛂 _Citoyens Aspirants_
+>   - 👶 _Citoyens Élèves_
 > - ⚓ **Professeurs de Combat en Vaisseaux**
->   - 🛑 _Citoyens Aspirants_
->   -  _Citoyens Élèves_
+>   - 🛂 _Citoyens Aspirants_
+>   - 👶 _Citoyens Élèves_
 > - ⚓ **Professeurs de Combat FPS**
->   - 🛑 _Citoyens Aspirants_
->   -  _Citoyens Élèves_
+>   - 🛂 _Citoyens Aspirants_
+>   - 👶 _Citoyens Élèves_
 
 ---
 
