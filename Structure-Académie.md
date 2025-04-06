@@ -70,6 +70,8 @@ Voici une idée détaillé de la structurations de l'Académie de l'orga
 >     - 🛑 _Citoyens Aspirants_
 >   - ⚓ **Sous Directeur de Formations de Gestion d'Inventaire**
 >     - 🛑 _Citoyens Aspirants_
+>   - ⚓ **Sous Directeur de Formations de Gestion d'Outils Web**
+>     - 🛑 _Citoyens Aspirants_
 
 ---
 
