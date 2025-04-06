@@ -1,6 +1,6 @@
 ---
 **Spéciaux**
-> - Conseillers suprêmes → Les Bots
+> Conseillers suprêmes → Les Bots
 ---
 
 🏛️ **Conseil d'État**
@@ -18,6 +18,6 @@
 ---
 
 🎓 **Conseillers Ministériels**
-> - 🎓 Conseillers Ministériels
+> 🎓 Conseillers Ministériels
 ---
 
