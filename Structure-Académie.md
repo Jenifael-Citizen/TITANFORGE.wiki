@@ -6,58 +6,70 @@ Voici une idée détaillé de la structurations de l'Académie de l'orga
 
 ---
 
-## **🎓 ACADÉMIE**
+## **🎓 TITANFORGE ACADÉMIE**
+- Dispense les formations plus spécifique au Nouveaux Arrivants
+- Aide à la formation continue des anciens membres, afin de toujours faire évoluer l'orga
 
-### **🌾 Division DÉMÉTER**
-- 🔱 **Directeur de Formations de Déméter**
-  - ⚓ **Sous Directeur de Formations Minage**
-    - 🛑 _Apprentis_
-  - ⚓ **Sous Directeur de Formations Salvage**
-    - 🛑 _Apprentis_
-  - ⚓ **Sous Directeur de Formations Agriculture**
-    - 🛑 _Apprentis_
+> ### **🌾 Division DÉMÉTER**
+> - 🔱 **Directeur de Formations de Déméter**
+>   - ⚓ **Sous Directeur de Formations Minage**
+>     - 🛑 _Apprentis_
+>   - ⚓ **Sous Directeur de Formations Salvage**
+>     - 🛑 _Apprentis_
+>   - ⚓ **Sous Directeur de Formations Agriculture**
+>     - 🛑 _Apprentis_
+> ### **💰 Division HERMÈS**
+> - 🔱 **Directeur de Formations d’Hermès**
+>   - ⚓ **Sous Directeur de Formations Vente/Achat**
+>     - 🛑 _Apprentis_
+>   - ⚓ **Sous Directeur de Formations Gestion des Stocks**
+>     - 🛑 _Apprentis_
+>   - ⚓ **Sous Directeur de Formations des Transports**
+>     - 🛑 _Apprentis_
+> ### **🛠️ Division HÉPHAÏSTOS**
+> - 🔱 **Directeur de Formations d’Héphaïstos**
+>   - ⚓ **Sous Directeur de Formations Construction de Bases**
+>     - 🛑 _Apprentis_
+>   - ⚓ **Sous Directeur de Formations Craft d’Items FPS**
+>     - 🛑 _Apprentis_
+>   - ⚓ **Sous Directeur de Formations Craft de Modules de Vaisseaux**
+>     - 🛑 _Apprentis_
+>   - ⚓ **Sous Directeur de Formations Construction/Réparation de Vaisseaux**
+>     - 🛑 _Apprentis_
+> ### **🌌 Division APOLLON**
+> - 🔱 **Vice-Amiral d’Apollon**
+>   - ⚓ **Capitaine Cartographie**
+>     - 🛑 _Volontaires Aspirants_
+>   - ⚓ **Capitaine Repérage de Sites**
+>     - 🛑 _Volontaires Aspirants_
+>   - ⚓ **Capitaine Sciences**
+>     - 🛑 _Volontaires Aspirants_
+> ### **⚔️ Division ATHÉNA**
+> - 🔱 **Vice-Amiral d’Athéna**
+>   - ⚓ **Capitaine Escorte et Défense**
+>     - 🛑 _Volontaires Aspirants_
+>   - ⚓ **Capitaine Combat Terrestre**
+>     - 🛑 _Volontaires Aspirants_
+>   - ⚓ **Capitaine Soutien Médical**
+>     - 🛑 _Volontaires Aspirants_
+>   - ⚓ **Capitaine Soutien de Ravitaillement et Réparation**
+>     - 🛑 _Volontaires Aspirants_
 
-### **💰 Division HERMÈS**
-- 🔱 **Directeur de Formations d’Hermès**
-  - ⚓ **Sous Directeur de Formations Vente/Achat**
-    - 🛑 _Apprentis_
-  - ⚓ **Sous Directeur de Formations Gestion des Stocks**
-    - 🛑 _Apprentis_
-  - ⚓ **Sous Directeur de Formations des Transports**
-    - 🛑 _Apprentis_
+---
 
-### **🛠️ Division HÉPHAÏSTOS**
-- 🔱 **Directeur de Formations d’Héphaïstos**
-  - ⚓ **Sous Directeur de Formations Construction de Bases**
-    - 🛑 _Apprentis_
-  - ⚓ **Sous Directeur de Formations Craft d’Items FPS**
-    - 🛑 _Apprentis_
-  - ⚓ **Sous Directeur de Formations Craft de Modules de Vaisseaux**
-    - 🛑 _Apprentis_
-  - ⚓ **Sous Directeur de Formations Construction/Réparation de Vaisseaux**
-    - 🛑 _Apprentis_
+## Centre de Formation
+- Tous Citoyens voulant rejoindre l'orga devra passer par là
+- Évalue les Nouveaux Aspirants, les forme si nécessaire et les oriente dans l'Université
+- Dispense les formations basiques aux joueurs qui en ont besoins
 
-### **🌌 Division APOLLON**
-
-- 🔱 **Vice-Amiral d’Apollon**
-  - ⚓ **Capitaine Cartographie**
-    - 🛑 _Volontaires Aspirants_
-  - ⚓ **Capitaine Repérage de Sites**
-    - 🛑 _Volontaires Aspirants_
-  - ⚓ **Capitaine Sciences**
-    - 🛑 _Volontaires Aspirants_
-
-### **⚔️ Division ATHÉNA**
-
-- 🔱 **Vice-Amiral d’Athéna**
-  - ⚓ **Capitaine Escorte et Défense**
-    - 🛑 _Volontaires Aspirants_
-  - ⚓ **Capitaine Combat Terrestre**
-    - 🛑 _Volontaires Aspirants_
-  - ⚓ **Capitaine Soutien Médical**
-    - 🛑 _Volontaires Aspirants_
-  - ⚓ **Capitaine Soutien de Ravitaillement et Réparation**
-    - 🛑 _Volontaires Aspirants_
+> ### Centre de Formation
+> - 🔱 **Directeur de Formations**
+>   - ⚓ **Sous Directeur de Formations de Pilotage**
+>     - 🛑 _Citoyens Aspirants_
+>   - ⚓ **Sous Directeur de Formations de Gestion de Vaisseaux**
+>     - 🛑 _Citoyens Aspirants_
+>   - ⚓ **Sous Directeur de Formations de Gestion d'Inventaire**
+>     - 🛑 _Citoyens Aspirants_
 
 ---
 
