@@ -95,13 +95,18 @@ Voici une idée pour organiser l'orga
 
 ---
 
-## ⚙️ **MATELOT | OUVRIER**
+# ⚙️ **MATELOT | OUVRIER**
 
-*Composition*
-- ⚙️ **Matelots | Ouvriers**
-- 🛑 _Volontaires Aspirants | Apprentis_
+- Représente l’effectif opérationnel principal de l’organisation.
+- Évolue en compétence grâce à l’encadrement et aux formations continues.
 
-*Fonctions*
-- Participent aux opérations selon leur spécialisation.
-- Appliquent les consignes données par les Sous-Officiers.
-- S’intègrent aux escouades, développent leur savoir-faire et progressent dans la hiérarchie.
+> ### ⚙️ **Matelots | Ouvriers**
+> - Participent aux opérations selon leur spécialisation.
+> - Appliquent les consignes données par les Sous-Officiers/Chefs.
+> - Peuvent être promus en fonction de leur implication, compétences et esprit d’équipe.
+> ### 🛑 _Volontaires Aspirants | Apprentis_
+> - Intègrent progressivement les escouades en tant que membres en observation et en formation.
+> - Reçoivent un accompagnement personnalisé pour découvrir les différents rôles.
+> - Doivent valider leur intégration par des missions et formations de base.
+> - Peuvent être réorientés ou promus selon leur profil, motivation et résultats.
+
