@@ -6,11 +6,7 @@ Voici une idée détaillé pour organiser l'orga
 
 ---
 
-# 🏛️ **CONSEIL D'ÉTAT**
-
-- Le Conseil d'État supervise l’organisation dans son ensemble, fixe les grandes orientations, garantit la cohérence stratégique entre les divisions et veille à l'efficacité opérationnelle.
-
-## 👑 **HAUT CONSEIL**
+# 🏛️ **HAUT CONSEIL**
 
 - Définit les grandes orientations politiques et structurelles de l’organisation.
 - Prend les décisions majeures (alliances, stratégies générales, priorités).
@@ -26,7 +22,21 @@ Voici une idée détaillé pour organiser l'orga
 > - Gèrent les équipes sous leur ministère et coordonnent les actions transversales.
 > - Proposent des projets ou réformes pour améliorer l’efficacité de l’organisation.
 
-## 🔱 **OFFICIERS SUPÉRIEURS | DIRECTIONS GÉNÉRALES**
+---
+
+# 🎓 **MINISTÈRES**
+
+- Les ministères sont responsables de la gestion et de l'optimisation des différents domaines de l’organisation. Chaque ministère travaille en étroite collaboration avec les autres divisions et les membres de terrain pour garantir une efficacité maximale.
+
+> ### 🎩 **Ministres**
+> ### 🎓 *Conseillers Ministériels*
+> - Assistent les Ministres dans la gestion quotidienne de leur département.
+> - Servent de relais entre les Ministres et les membres de terrain pour garantir la cohérence des actions.
+> - Peuvent être chargés de missions spécifiques ou temporaires en fonction des priorités de l'organisation.
+
+---
+
+# 🔱 **OFFICIERS SUPÉRIEURS | DIRECTIONS GÉNÉRALES**
 
 - Dirigent chaque division selon les objectifs fixés par le Haut Conseil.
 - Coordonnent et assurent le bon fonctionnement opérationnel.
@@ -42,18 +52,6 @@ Voici une idée détaillé pour organiser l'orga
 > - Supervisent et garantissent la qualité des enseignements internes.
 > - Adaptent les formations aux besoins.
 > - Assurent la montée en compétence des membres et le suivi des cursus.
-
----
-
-# 🎓 **MINISTÈRES**
-
-- Les ministères sont responsables de la gestion et de l'optimisation des différents domaines de l’organisation. Chaque ministère travaille en étroite collaboration avec les autres divisions et les membres de terrain pour garantir une efficacité maximale.
-
-> ### 🎩 **Ministres**
-> ### 🎓 *Conseillers Ministériels*
-> - Assistent les Ministres dans la gestion quotidienne de leur département.
-> - Servent de relais entre les Ministres et les membres de terrain pour garantir la cohérence des actions.
-> - Peuvent être chargés de missions spécifiques ou temporaires en fonction des priorités de l'organisation.
 
 ---
 
