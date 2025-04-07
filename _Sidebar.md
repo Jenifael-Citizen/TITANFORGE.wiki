@@ -1,7 +1,7 @@
+> ## [Découpage de divisions](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/D%C3%A9coupage-de-divisions)
+
 > ## [Organisation](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Organisation-Rapide)
 > > ### [Détaillé](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Organisation-D%C3%A9taill%C3%A9)
-
-> ## [Découpage de divisions](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/D%C3%A9coupage-de-divisions)
 
 > ## [Structure](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Structure-Rapide)
 > > ### [Haut Conseil](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Structure-Haut-Conseil)
