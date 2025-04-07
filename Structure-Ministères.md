@@ -13,8 +13,8 @@ Voici une idée détaillé de la structurations des Ministères
 - 🛠️ *Conseiller en Formation Technique* → Responsable de la formation dans les métiers techniques (ex : minage, construction, réparation).
 - 📋 *Conseiller en Formation Gestion* → Responsable des formations en gestion, planification, et gestion des ressources.
 - ⚔️ *Conseiller en Formation Militaire* → Responsable des formations tactiques, de combat et de défense (ex : stratégie militaire, techniques de combat).
-- 🔱 *Directeur de l'Université TitanForge* → 
-- 🔱 *Directeur de l'École TitanForge* → 
+- 🔱 *Directeur de l'Université TITANFORGE* → Responsable de l'Université de l'organisation, fait remonter les informations sur les aspirants et membres.
+- 🔱 *Directeur de l'École TITANFORGE* → Responsable de l'École de l'organisation, fait remonter le dossier des écoliers les plus prometteurs.
 
 *Fonctions*
 - Assure la formation des recrues selon les besoins de l’organisation.
