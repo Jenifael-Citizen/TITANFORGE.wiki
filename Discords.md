@@ -49,6 +49,7 @@ Idée de nom de Bot
 ### Cronos = Chef de Titans = Bot admin
 > - Discord Admin
 > - Discord Principal
+> - Discord Académie
 ### Thémis = Titanide de la loi divine, de l'ordre et des traditions. = Bot général
 > - Discord Admin
 > - Discord Principal
