@@ -6,13 +6,10 @@ Voici une idée rapide pour organiser l'orga
 
 ---
 
-# 🏛️ **CONSEIL D'ÉTAT**
-## 👑 **HAUT CONSEIL**
+
+# 🏛️ **HAUT CONSEIL**
 > ### 👑 **Présidents**
 > ### 🎩 **Ministres**
-## 🔱 **OFFICIERS SUPÉRIEURS | DIRECTIONS GÉNÉRALES**
-> ### 🔱 **Amiraux | Directeurs Général**
-> ### 🔱 **Vice-Amiraux | Directeurs de Formations**
 
 ---
 
@@ -21,6 +18,12 @@ Voici une idée rapide pour organiser l'orga
 > ### 🎓 *Conseillers Ministériels*
 > > ### 🔱 *Directeur de l'Université*
 > > ### 🔱 *Directeur de l'École*
+
+---
+
+# 🔱 **OFFICIERS SUPÉRIEURS | DIRECTIONS GÉNÉRALES**
+> ### 🔱 **Amiraux | Directeurs Général**
+> ### 🔱 **Vice-Amiraux | Directeurs de Formations**
 
 ---
 
