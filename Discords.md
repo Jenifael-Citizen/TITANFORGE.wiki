@@ -45,3 +45,5 @@ Idée de nom de Bot
 ### Thémis = Titanide de la loi divine = Bot général
 ### Mnémosyne = Titanide de la mémoire = Bot Informations
 ### Phébé = Titanide de la prophétie et l'intellect = Bot Académie
+
+---
