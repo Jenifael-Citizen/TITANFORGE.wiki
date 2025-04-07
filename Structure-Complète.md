@@ -13,24 +13,39 @@
 ---
 
 ## 🎩 Ministères
-### 🎓 MINISTÈRE DES FORMATIONS
-> ### 🛠️ Conseiller en Formation Technique
-> ### 📋 Conseiller en Formation Gestion
-> ### ⚔️ Conseiller en Formation Militaire
-> ### 🔱 Directeur de l'Université TITANFORGE
-> ### 🔱 Directeur de l'École TITANFORGE
-
-### 👥 MINISTÈRE DU RECRUTEMENT
-> ### 🔍 Conseillers en Sélection des Recrues
-> ### 📊 Conseillers en Suivi des Recrues
-
-### 📢 *MINISTÈRE DES RELATIONS*
-> ### 📢 MINISTÈRE DU MARKETING
-> > ### 📣 Conseiller en Stratégies de Communication
-> > ### 💻 Conseiller en Gestion des Réseaux Sociaux
-
-> ### 🌍 MINISTÈRE DE LA DIPLOMATIE
-> > ### 🤝 Conseillers en Négociations 
-> > ### 🌐 Conseillers en Relations Intergalactique
+### 🎩 Conseillers Ministériels
+### 🔱 Directeur de l'Université
+### 🔱 Directeur de l'École
 
 ---
+
+## 📌 Divisions
+### 📌 Divisions Civiles
+> ### 🔱 Directeur Général
+> ### 🔱 Directeur de Formations
+> ### ⚓ Directeur de Secteur
+> ### ⚓ Sous Directeur de Formations
+> ### 🎖 Directeur de Production
+> ### 🪖 Manager
+> ### ⚙️ Ouvrier
+> ### 🛑 Apprenti
+
+### 📌 Divisions Militaires
+> ### 🔱 Amiral
+> ### 🔱 Vice-Amiral
+> ### ⚓ Contre-Amiral
+> ### ⚓ Capitaine
+> ### 🎖 Lieutenant
+> ### 🪖 Major
+> ### ⚙️ Matelots
+> ### 🛑 Volontaires Aspirants
+
+---
+
+## 👤 CITOYENS
+
+Ne sont pas encore dans l'orga
+
+### 👤 Citoyens
+### 🛂 Citoyens Aspirants
+### 👶 Citoyens Élèves
