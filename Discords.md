@@ -42,8 +42,8 @@ Idée de nom de Bot
 
 ### Théia = Titanide de la vue et de la lumière = Bot Statut
 ### Cronos = Chef de Titans = Bot admin
-### Thémis = Titanide de la loi divine = Bot général
+### Thémis = Titanide de la loi divine, de l'ordre et des traditions. = Bot général
 ### Mnémosyne = Titanide de la mémoire = Bot Informations
-### Phébé = Titanide de la prophétie et l'intellect = Bot Académie
+### Phébé = Titanide de la clarté, de la prophétie et l'intellect = Bot Académie
 
 ---
