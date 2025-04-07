@@ -52,6 +52,7 @@ Idée de nom de Bot
 ### Thémis = Titanide de la loi divine, de l'ordre et des traditions. = Bot général
 > - Discord Admin
 > - Discord Principal
+> - Discord Académie
 ### Mnémosyne = Titanide de la mémoire = Bot Informations
 > - Discord Admin
 > - Discord Principal
