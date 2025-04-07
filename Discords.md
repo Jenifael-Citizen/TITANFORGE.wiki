@@ -59,7 +59,6 @@ Idée de nom de Bot
 > - Discord Principal
 > - Discord Académie
 ### Phébé = Titanide de la clarté, de la prophétie et l'intellect = Bot Académie
-> - Discord Admin
 > - Discord Académie
 
 ---
