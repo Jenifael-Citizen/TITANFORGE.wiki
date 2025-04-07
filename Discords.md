@@ -3,6 +3,7 @@
 Pour une clarification du Discord Principal
 
 ---
+
 # TITANFORGE Grand Conseil
 
 Discord regroupant les Salons de "Gestions" de l'orga
@@ -11,11 +12,13 @@ Discord regroupant les Salons de "Gestions" de l'orga
 ### 🎓 **MINISTÈRES**
 
 ---
+
 # TITANFORGE Conglomerate
 
-Discord Principal 
+Discord Principal
 
 ---
+
 # 🎓 TITANFORGE Académie
 
 Regroupe les salons "écris" de l'académie de l'orga, tous en gardant les membres sur le Discord Principal
@@ -29,3 +32,16 @@ Regroupe les salons "écris" de l'académie de l'orga, tous en gardant les membr
 ### ⚓ Professeurs
 ### 🛂 Citoyens Aspirants
 ### 👶 Citoyens Élèves
+
+---
+---
+
+Idée de nom de Bot
+
+---
+
+### Théia = Titanide de la vue et de la lumière = Bot Statut
+### Cronos = Chef de Titans = Bot admin
+### Thémis = Titanide de la loi divine = Bot général
+### Mnémosyne = Titanide de la mémoire = Bot Informations
+### Phébé = Titanide de la prophétie et l'intellect = Bot Académie
