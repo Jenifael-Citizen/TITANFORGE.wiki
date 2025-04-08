@@ -61,7 +61,3 @@ Ne sont pas encore dans l'orga
 ### 👶 Citoyens Élèves
 
 ---
-
-- Page [**Structures**](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Structure-Rapide)
-
----
