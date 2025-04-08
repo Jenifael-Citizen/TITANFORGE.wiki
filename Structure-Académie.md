@@ -40,12 +40,12 @@ Voici une idée détaillé de la structurations de l'Académie de l'orga
 >   - ⚓ **Sous Directeur de Formations Construction/Réparation de Vaisseaux**
 >     - 🛑 _Apprentis_
 
-> - 🔱 **Vice-Amiral d’Apollon**
->   - ⚓ **Capitaine Cartographie**
+> - 🔱 ** Directeur des Sciences d’Apollon**
+>   - ⚓ **Sous Directeur des Sciences des Cartographie**
 >     - 🛑 _Volontaires Aspirants_
->   - ⚓ **Capitaine Repérage de Sites**
+>   - ⚓ **Sous Directeur des Sciences du Repérage de Sites**
 >     - 🛑 _Volontaires Aspirants_
->   - ⚓ **Capitaine Sciences**
+>   - ⚓ **Sous Directeur des Sciences des Sciences**
 >     - 🛑 _Volontaires Aspirants_
 
 > - 🔱 **Vice-Amiral d’Athéna**
