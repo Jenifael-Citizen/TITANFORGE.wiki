@@ -17,7 +17,3 @@ Voici une idée détaillé de la structurations du Haut Conseil
     - 🌍 **Ministre de la Diplomatie** → Gère les relations inter-organisations et les alliances.
 
 ---
-
-- Page [**Structures**](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Structure-Rapide)
-
----
