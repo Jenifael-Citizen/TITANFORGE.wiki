@@ -90,7 +90,3 @@ Voici une idée détaillé de la structurations de l'Académie de l'orga
 >   - 👶 _Citoyens Élèves_
 
 ---
-
-- Page [**Structures**](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Structure-Rapide)
-
----
