@@ -103,7 +103,7 @@ Voici une idée rapide de la structurations de l'orga
 
 ## **📌 Organisation de l'orga**
 
-[plus d'infos..](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Organisation)
+[plus d'infos..](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Organisation-Rapide)
 
 ---
 
