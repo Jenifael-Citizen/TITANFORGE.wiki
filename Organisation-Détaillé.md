@@ -42,12 +42,12 @@ Voici une idée détaillé pour organiser l'orga
 - Coordonnent et assurent le bon fonctionnement opérationnel.
 - Participent à l’élaboration des procédures internes, méthodes de travail et standards de formation.
 
-> ### 🔱 **Amiraux | Directeurs Général**
+> ### 🔱 **Amiraux | Directeurs Général | Directeur de Centre**
 > - Commandent une division dans son ensemble.
 > - Garantissent la coordination entre les différentes sections (rôles) de leur division.
 > - Assurent l’application des directives stratégiques issues du Haut Conseil.
 > - Représentent leur division au sein du Conseil d’État.
-> ### 🔱 **Vice-Amiraux | Directeurs de Formations**
+> ### 🔱 **Vice-Amiraux | Directeurs de Formations | Directeur des Sciences**
 > - Responsables de la formation dans leur division.
 > - Supervisent et garantissent la qualité des enseignements internes.
 > - Adaptent les formations aux besoins.
@@ -63,17 +63,17 @@ Voici une idée détaillé pour organiser l'orga
 - Gèrent les membres, en supervisant les opérations quotidiennes et la cohésion au sein de leur équipe.
 - Organisent et coordonnent les missions selon les besoins opérationnels.
 
-> ### ⚓ **Contre-Amiraux | Directeur de Secteur**
+> ### ⚓ **Contre-Amiraux | Directeur de Secteur | Directeur de Services**
 > - Responsables opérationnels d’un rôle précis au sein de leur division.
 > - Coordonnent les unités et veillent à la bonne exécution des missions.
 > - Font appliquer les directives de l'Amiral et assurent la cohérence des actions de terrain.
 > - Assurent un lien direct avec les Lieutenants sur les opérations.
-> ### ⚓ **Capitaines | Sous Directeurs de Formations**
+> ### ⚓ **Capitaines | Sous Directeurs de Formations | Sous Directeur des Sciences**
 > - Responsables de la formation spécialisée pour un rôle donné.
 > - Développent et appliquent les programmes d’enseignement.
 > - Évaluent les compétences des membres, participent à leur progression.
-> - Collaborent avec les Vice-Amiraux/Directeurs de Formations.. pour maintenir un haut niveau de professionnalisme.
-> ### 🎖 **Lieutenants | Directeurs de Production**
+> - Collaborent avec les Vice-Amiraux/Directeurs de Formations/Directeur des Sciences pour maintenir un haut niveau de professionnalisme.
+> ### 🎖 **Lieutenants | Directeurs de Production | Directeur de Projets**
 > - Organisent les équipes opérationnelles pour les différentes missions.
 > - Supervisent les actions sur le terrain et veillent à leur bon déroulement.
 > - Commandent une Unité/Ligne de Production (équipe spécialisée) sous la direction d’un Contre-Amiral/Directeurs de Secteur.
@@ -86,9 +86,9 @@ Voici une idée détaillé pour organiser l'orga
 - Forment et évaluent les Matelots/Ouvriers sur les missions.
 - Assurent la cohésion de groupe et le respect de la hiérarchie.
 
-> ### 🪖 **Majors | Manager**
+> ### 🪖 **Majors | Manager | Chef de Recherche**
 > - Veillent à l'exécution des tâches spécifiques de l'Escadron/Équipe.
-> - Assistent les Lieutenants/Directeurs de Production dans la coordination quotidienne des opérations.
+> - Assistent les Lieutenants/Directeurs de Production/Directeur de Projets dans la coordination quotidienne des opérations.
 > - Encadrent et assurent le suivi des performances de leur équipe.
 
 ---
@@ -98,11 +98,11 @@ Voici une idée détaillé pour organiser l'orga
 - Représente l’effectif opérationnel principal de l’organisation.
 - Évolue en compétence grâce à l’encadrement et aux formations continues.
 
-> ### ⚙️ **Matelots | Ouvriers**
+> ### ⚙️ **Matelots | Ouvriers | Technicien**
 > - Participent aux opérations selon leur spécialisation.
 > - Appliquent les consignes données par les Sous-Officiers/Chefs.
 > - Peuvent être promus en fonction de leur implication, compétences et esprit d’équipe.
-> ### 🛑 _Volontaires Aspirants | Apprentis_
+> ### 🛑 _Volontaires Aspirants | Apprentis | Stagiaire_
 > - Intègrent progressivement les escouades en tant que membres en observation et en formation.
 > - Reçoivent un accompagnement personnalisé pour découvrir les différents rôles.
 > - Doivent valider leur intégration par des missions et formations de base.
