@@ -84,8 +84,8 @@ Voici une idée rapide de la structurations de l'orga
 > *Divisions Scientifique*
 > | Grade | Fonction | Niveau |
 > | -- | -- | -- |
-> | 🔱 **Directeur de Sciences** | Responsable de la formation au sein d’une division. | Chef Formateur de Division |
-> | ⚓ **Sous Directeur de Sciences** | Formateur expert dans un domaine précis. | Chef Formateur de Service |
+> | 🔱 **Directeur des Sciences** | Responsable de la formation au sein d’une division. | Chef Formateur de Division |
+> | ⚓ **Sous Directeur des Sciences** | Formateur expert dans un domaine précis. | Chef Formateur de Service |
 > | 🛑 _Stagiaire_ | Nouveaux membres en formation. | Recrue |
 
 ### 🎓 École TITANFORGE
