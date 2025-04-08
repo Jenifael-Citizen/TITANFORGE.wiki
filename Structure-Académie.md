@@ -42,11 +42,11 @@ Voici une idée détaillé de la structurations de l'Académie de l'orga
 
 > - 🔱 ** Directeur des Sciences d’Apollon**
 >   - ⚓ **Sous Directeur des Sciences des Cartographie**
->     - 🛑 _Volontaires Aspirants_
+>     - 🛑 _Stagiaires_
 >   - ⚓ **Sous Directeur des Sciences du Repérage de Sites**
->     - 🛑 _Volontaires Aspirants_
+>     - 🛑 _Stagiaires_
 >   - ⚓ **Sous Directeur des Sciences des Sciences**
->     - 🛑 _Volontaires Aspirants_
+>     - 🛑 _Stagiaires_
 
 > - 🔱 **Vice-Amiral d’Athéna**
 >   - ⚓ **Capitaine Escorte et Défense**
