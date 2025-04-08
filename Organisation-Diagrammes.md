@@ -1,6 +1,6 @@
 ---
 
-# Hiérachie
+# Hiérarchie
 ![DiagrammeTitanForge1 drawio](https://github.com/user-attachments/assets/fd7170fc-cff5-487c-b431-0a36c4d0fc9a)
 ---
 
