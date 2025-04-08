@@ -9,4 +9,5 @@
 
 > ## [Organisation](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Organisation-Rapide)
 > > ### [Détaillé](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Organisation-D%C3%A9taill%C3%A9)
+> > ### [Diagrammes](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Organisation-Diagrammes)
 
