@@ -22,29 +22,29 @@ Voici une idée rapide pour organiser l'orga
 ---
 
 # 🔱 **OFFICIERS SUPÉRIEURS | DIRECTIONS GÉNÉRALES**
-> ### 🔱 **Amiraux | Directeurs Général**
-> ### 🔱 **Vice-Amiraux | Directeurs de Formations**
+> ### 🔱 **Amiraux | Directeurs Général | Directeur de Centre**
+> ### 🔱 **Vice-Amiraux | Directeurs de Formations | Directeur des Sciences**
 
 ---
 
 # ⚓ **OFFICIERS | DIRECTIONS**
-> ### ⚓ **Contre-Amiraux | Directeur de Secteur**
-> ### ⚓ **Capitaines | Sous Directeurs de Formations**
-> ### 🎖 **Lieutenants | Directeurs de Production**
+> ### ⚓ **Contre-Amiraux | Directeur de Secteur | Directeur de Services**
+> ### ⚓ **Capitaines | Sous Directeurs de Formations | Sous Directeur des Sciences**
 > > - ⚓ *Professeurs*
+> ### 🎖 **Lieutenants | Directeurs de Production | Directeur de Projets**
 
 ---
 
 # 🪖 **SOUS OFFICIERS | CHEFS**
-> ### 🪖 **Majors | Manager**
-> *Premier Maître | Chef d'Équipe* → Ajout futur possible
+> ### 🪖 **Majors | Manager | Chef de Recherche**
+> *Premier Maître | Chef d'Équipe | Chargé de recherche* → Ajout futur possible
 
 ---
 
 # ⚙️ **MATELOT | OUVRIER**
-> *Quartier-Maître | Ouvrier Modèle* → Ajout futur possible
-> ### ⚙️ **Matelots | Ouvriers**
-> ### 🛑 _Volontaires Aspirants | Apprentis_
+> *Quartier-Maître | Ouvrier Qualifié | Ingénieur* → Ajout futur possible
+> ### ⚙️ **Matelots | Ouvriers | Technicien**
+> ### 🛑 _Volontaires Aspirants | Apprentis | Stagiaire_
 
 ---
 
