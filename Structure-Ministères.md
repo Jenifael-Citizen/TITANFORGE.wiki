@@ -66,7 +66,3 @@ Voici une idée détaillé de la structurations des Ministères
 - Assurer la représentation de l’organisation lors d’événements diplomatiques ou inter-factions.
 
 ---
-
-- Page [**Structures**](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Structure-Rapide)
-
----
