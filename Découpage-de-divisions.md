@@ -16,7 +16,7 @@ Voici une idée de découpage des différents rôles
 
 - **🛠️ Division Craft** → *Division Civile* → Construction, Fabrication, Réparation
 
-- **🌌 Division Exploration et Sciences** → *Division Militaire* → Cartographie, Repérage, Sciences
+- **🌌 Division Exploration et Sciences** → *Division Scientifique* → Cartographie, Repérage, Sciences
 
 - ⚔️ **Division Militaire** → *Division Militaire* → Défense, Sécurité, Ravitaillement et Réparation
 
