@@ -77,17 +77,17 @@ Voici une idée détaillé de la structurations des divisions dans l'orga
 >     - 🎖 **Directeurs de Projets**
 >       - 🪖 **Chefs de Recherche**
 >         - ⚙️ **Techniciens**
->         - 🛑 _Apprentis_
+>         - 🛑 _Stagiaires_
 >   - ⚓ **Directeur de Service des Repérage de Sites**
 >     - 🎖 **Directeurs de Projets**
 >       - 🪖 *Chefs de Recherche**
 >         - ⚙️ **Techniciens**
->         - 🛑 _Apprentis_
+>         - 🛑 _Stagiaires_
 >   - ⚓ **Directeur de Service des Sciences**
 >     - 🎖 **Directeurs de Projets**
 >       - 🪖 **Chefs de Recherche**
 >         - ⚙️ **Techniciens**
->         - 🛑 _Apprentis_
+>         - 🛑 _Stagiaires_
 
 ### **⚔️ Division ATHÉNA**
 > - 🔱 **Amiral d’Athéna**
