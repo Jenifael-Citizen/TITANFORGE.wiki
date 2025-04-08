@@ -48,6 +48,16 @@ Voici une idée rapide de la structurations de l'orga
 | ⚙️ **Ouvrier** | Membres actifs spécialisés | Membre d'Équipe |
 | 🛑 _Apprenti_ | Nouveaux membres en formation | Recrue |
 
+### Divisions Scientifique
+| Grade | Fonction | Niveau |
+| -- | -- | -- |
+| 🔱 **Directeur Général** | Commande la division | Chef de Division |
+| ⚓ **Directeur de Secteur** | Dirige un rôle spécifique au sein de la division | Chef de Secteur |
+| 🎖 **Directeur de Production** | Encadre une équipe sous un Contre-Amiral | Chef de Ligne de Production |
+| 🪖 **Manager** | Dirige une équipe au sein de ligne de production | Manager |
+| ⚙️ **Ouvrier** | Membres actifs spécialisés | Membre d'Équipe |
+| 🛑 _Apprenti_ | Nouveaux membres en formation | Recrue |
+
 [plus d'infos..](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Structure-Divisions)
 
 ---
@@ -65,6 +75,13 @@ Voici une idée rapide de la structurations de l'orga
 > | 🛑 _Volontaire Aspirant_ | Nouveaux membres en formation. | Recrue |
 
 > *Divisions Civiles*
+> | Grade | Fonction | Niveau |
+> | -- | -- | -- |
+> | 🔱 **Directeur de Formations** | Responsable de la formation au sein d’une division. | Chef Formateur de Division |
+> | ⚓ **Sous Directeur de Formations** | Formateur expert dans un domaine précis. | Chef Formateur de Secteur |
+> | 🛑 _Apprenti_ | Nouveaux membres en formation. | Recrue |
+
+> *Divisions Scientifique*
 > | Grade | Fonction | Niveau |
 > | -- | -- | -- |
 > | 🔱 **Directeur de Formations** | Responsable de la formation au sein d’une division. | Chef Formateur de Division |
