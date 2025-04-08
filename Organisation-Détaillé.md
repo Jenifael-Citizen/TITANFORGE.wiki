@@ -127,3 +127,9 @@ Voici une idée détaillé pour organiser l'orga
 > - Personnes inscrites à l’École TITANFORGE sans volonté actuelle de rejoindre l’organisation.
 > - Viennent pour apprendre et se former dans un cadre neutre.
 > - Peuvent évoluer vers le statut d’Aspirant selon leur intérêt.
+
+---
+
+- Page [**Structures**](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Structure-Rapide)
+
+---
