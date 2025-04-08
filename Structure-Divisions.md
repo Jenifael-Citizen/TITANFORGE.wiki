@@ -72,22 +72,22 @@ Voici une idée détaillé de la structurations des divisions dans l'orga
 >         - 🛑 _Apprentis_
 
 ### **🌌 Division APOLLON**
-> - 🔱 **Amiral d’Apollon**
->   - ⚓ **Contre-Amiral Cartographie**
->     - 🎖 **Lieutenants**
->       - 🪖 **Majors**
->         - ⚙️ **Matelots**
->         - 🛑 _Volontaires Aspirants_
->   - ⚓ **Contre-Amiral Repérage de Sites**
->     - 🎖 **Lieutenants**
->       - 🪖 **Majors**
->         - ⚙️ **Matelots**
->         - 🛑 _Volontaires Aspirants_
->   - ⚓ **Contre-Amiral Sciences**
->     - 🎖 **Lieutenants**
->       - 🪖 **Majors**
->         - ⚙️ **Matelots**
->         - 🛑 _Volontaires Aspirants_
+> - 🔱 **Directeur de Centre d’Apollon**
+>   - ⚓ **Directeur de Service Cartographie**
+>     - 🎖 **Directeurs de Projets**
+>       - 🪖 **Chefs de Recherche**
+>         - ⚙️ **Techniciens**
+>         - 🛑 _Apprentis_
+>   - ⚓ **Directeur de Service des Repérage de Sites**
+>     - 🎖 **Directeurs de Projets**
+>       - 🪖 *Chefs de Recherche**
+>         - ⚙️ **Techniciens**
+>         - 🛑 _Apprentis_
+>   - ⚓ **Directeur de Service des Sciences**
+>     - 🎖 **Directeurs de Projets**
+>       - 🪖 **Chefs de Recherche**
+>         - ⚙️ **Techniciens**
+>         - 🛑 _Apprentis_
 
 ### **⚔️ Division ATHÉNA**
 > - 🔱 **Amiral d’Athéna**
