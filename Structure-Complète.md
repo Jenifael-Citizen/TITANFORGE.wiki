@@ -30,6 +30,16 @@
 > ### ⚙️ Ouvrier
 > ### 🛑 Apprenti
 
+### 📌 Divisions Scientifique
+> ### 🔱 Directeur de Centre
+> ### 🔱 Directeur des Sciences
+> ### ⚓ Directeur de Services
+> ### ⚓ Sous Directeur des Sciences
+> ### 🎖 Directeur de Projets
+> ### 🪖 Chef de Recherche
+> ### ⚙️ Technicien
+> ### 🛑 Stagiaire
+
 ### 📌 Divisions Militaires
 > ### 🔱 Amiral
 > ### 🔱 Vice-Amiral
