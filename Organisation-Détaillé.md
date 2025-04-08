@@ -130,6 +130,6 @@ Voici une idée détaillé pour organiser l'orga
 
 ---
 
-- Page [**Structures**](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Structure-Rapide)
+- Page [**Organistion**](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Organisation-Rapide)
 
 ---
