@@ -106,7 +106,3 @@ Voici une idée rapide de la structurations de l'orga
 [plus d'infos..](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Organisation-Rapide)
 
 ---
-
-- Page [**Structures**](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Structure-Rapide)
-
----
