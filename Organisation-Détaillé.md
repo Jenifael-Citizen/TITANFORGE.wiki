@@ -129,7 +129,3 @@ Voici une idée détaillé pour organiser l'orga
 > - Peuvent évoluer vers le statut d’Aspirant selon leur intérêt.
 
 ---
-
-- Page [**Organistion**](https://github.com/Jenifael-Citizen/TITANFORGE/wiki/Organisation-Rapide)
-
----
